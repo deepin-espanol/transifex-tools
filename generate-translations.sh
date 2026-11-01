@@ -14,15 +14,30 @@
 #-  notes   : 
 #-==============================================================================
 
-#Comprobar si /usr/lib/qt5/bin/lrelease está instalado - #Check if /usr/lib/qt5/bin/lrelease are installed
-if [[ -z $(which /usr/lib/qt5/bin/lrelease) ]]; then
-	#statements
-	echo "The /usr/lib/qt5/bin/lrelease command is necessary to generate translations files."
-	echo "Install /usr/lib/qt5/bin/lrelease with the following command."
-	echo "sudo apt install qttools5-dev-tools"
+#Buscar un lrelease que funcione (Qt5 o Qt6) - #Find a working lrelease (Qt5 or Qt6)
+#Se puede forzar uno con la variable LRELEASE - #You can force one with the LRELEASE variable
+#  LRELEASE=/ruta/a/lrelease ./generate-translations.sh
+#/usr/bin/lrelease suele ser qtchooser, que falla si no está Qt5, por eso se prueba ejecutándolo
+#/usr/bin/lrelease is usually qtchooser, which fails without Qt5, so each candidate is test-run
+QM_GENERATOR=""
+for CANDIDATE in "$LRELEASE" /usr/lib/qt5/bin/lrelease /usr/lib/qt6/bin/lrelease lrelease6 lrelease-qt5 lrelease; do
+	if [[ -n "$CANDIDATE" ]] && command -v "$CANDIDATE" > /dev/null 2>&1 \
+		&& "$CANDIDATE" -version > /dev/null 2>&1; then
+		QM_GENERATOR=$CANDIDATE
+		break
+	fi
+done
+
+if [[ -z "$QM_GENERATOR" ]]; then
+	echo "The lrelease command is necessary to generate translations files."
+	echo "Install lrelease with one of the following commands."
+	echo "sudo apt install qt6-l10n-tools      (Qt6)"
+	echo "sudo apt install qttools5-dev-tools  (Qt5)"
 
 	exit 1
 fi
+
+echo "Using lrelease: $QM_GENERATOR"
 
 #Comprobar si msgfmt está instalado - #Check if msgfmt are installed
 if [[ -z $(which msgfmt) ]]; then
@@ -37,7 +52,6 @@ fi
 DIR_TRANSLATIONS="translations"
 APPLICACION_NAME=""
 
-QM_GENERATOR=/usr/lib/qt5/bin/lrelease
 MO_GENERATOR=msgfmt
 
 cd $DIR_TRANSLATIONS
