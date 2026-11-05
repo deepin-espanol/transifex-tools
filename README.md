@@ -139,36 +139,41 @@ Run ** `undo_last_patch-translations.sh` ** to undo the last translation patch.
 # Español
 
 ## Obtener token
-Debe obtener un token para iniciar sesión en transifex por consola. El cliente necesita un token API Transifex para autenticarse. Si aún no tiene un token, puede generar uno en https://www.transifex.com/user/settings/api/.
+Debe obtener un token para iniciar sesión en Transifex por consola. El cliente necesita un token API de Transifex para autenticarse. Si aún no tiene un token, puede generar uno en https://app.transifex.com/user/settings/api/.
 
-**El token es una credencial de acceso a su cuenta de transifex, sea cuidadoso y no la comparta con nadie.**
+**El token es una credencial de acceso a su cuenta de Transifex, sea cuidadoso y no la comparta con nadie.**
+
+
+## Instalar dependencias
+
+`sudo apt install git curl diffutils diffuse gettext qt6-l10n-tools`
+
+En sistemas que solo tienen Qt5, use `qttools5-dev-tools` en lugar de `qt6-l10n-tools`. `generate-translations.sh` encuentra `lrelease` automáticamente (Qt5 o Qt6); para forzar uno en concreto, ejecute `LRELEASE=/ruta/a/lrelease ./generate-translations.sh`.
 
 
 ## Instalar cliente
-El cliente es para usarse en la terminal, se instala con los siguiente comandos.
+Estos scripts usan el cliente actual de Transifex (`tx`, escrito en Go). El cliente antiguo en Python (`pip install transifex-client`) está descontinuado y ya no funciona con Transifex.
 
-`sudo apt install python3-pip git`
+Instálelo en `~/.local/bin` con los siguientes comandos. El instalador descarga `tx` en la carpeta actual y la agrega a su `PATH`.
 
-`sudo pip install transifex-client`
+`mkdir -p ~/.local/bin && cd ~/.local/bin`
 
+`curl -o- https://raw.githubusercontent.com/transifex/cli/master/install.sh | bash`
 
-## Actualizar cliente
-Para actualizar el cliente, ejecute:
-
-`pip install --upgrade transifex-client`
-
-También puede ver qué versión del cliente está ejecutando actualmente con este comando:
+Cierre y vuelva a abrir la terminal, y compruebe la versión instalada:
 
 `tx --version`
 
 
+## Actualizar cliente
+Para actualizar el cliente, vuelva a ejecutar los comandos de instalación.
+
+
 ## Iniciar cliente
 
-Ejecute el siguiente comando y peque el token de transifex cuando lo solicite.
+No hace falta ejecutar `tx init` a mano: **`tx-configure.sh`** lo hace. La primera vez que `tx` se conecte a Transifex le pedirá su token API y lo guardará en `~/.transifexrc`. También puede pasarlo con la variable de entorno `TX_TOKEN`.
 
-`tx init --skipsetup`
-
-**El archivo `~/.transifexrc` contiene el token y sus credenciales de acceso a transifex, sea cuidadoso y no lo comparta con nadie.**
+**El archivo `~/.transifexrc` contiene el token y sus credenciales de acceso a Transifex, sea cuidadoso y no lo comparta con nadie.**
 
 
 ## Crear repositorio de proyectos
