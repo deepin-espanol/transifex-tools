@@ -77,28 +77,29 @@ Assign scripts execution permissions with the following command.
 
 Run **`tx-configure.sh`** to configure all projects.
 
-The configuration is saved in the ** `.tx` ** folder.
+The configuration is saved in the **`.tx`** folder.
 
 The downloaded files are:
 
-1. `project.conf`
+1. `projects.conf`
 2. `tx-configure.sh`
 3. `tx-download.sh`
 4. `backup-resources.sh`
 5. `compare.sh`
-6. `generate-translations`
+6. `generate-translations.sh`
 7. `os_translations.conf`
 8. `check_os_tranlations_config.sh`
 9. `patch-translations.sh`
 10. `undo_last_patch-translations.sh`
+11. `show_patch-translations.sh`
 
-**`project.conf`** contains the project list, one project per line in the following format.
+**`projects.conf`** contains the project list, one project per line in the following format.
 
-`project_name = project_ URL`
+`project_name = project_URL`
 
-If you need to add or remove projects, edit **`project.conf`**.
+If you need to add or remove projects, edit **`projects.conf`**.
 
-** `os_translations.conf` ** contains the index you specify:
+**`os_translations.conf`** contains the index you specify:
 1. The location of the translations downloaded from
 transifex.
 2. The location of the translations to be patched.
@@ -132,7 +133,7 @@ operating system and Deepin applications.
 
 
 ## Undo the last Deepin translation patch
-Run ** `undo_last_patch-translations.sh` ** to undo the last translation patch.
+Run **`undo_last_patch-translations.sh`** to undo the last translation patch.
 
 
 
@@ -192,22 +193,23 @@ La configuración se guarda en la carpeta **`.tx`**.
 
 Los archivos descargados son:
 
-1. `project.conf`
+1. `projects.conf`
 2. `tx-configure.sh`
 3. `tx-download.sh`
 4. `backup-resources.sh`
 5. `compare.sh`
-6. `generate-translations`
+6. `generate-translations.sh`
 7. `os_translations.conf`
 8. `check_os_tranlations_config.sh`
 9. `patch-translations.sh`
 10. `undo_last_patch-translations.sh`
+11. `show_patch-translations.sh`
 
-**`project.conf`** contiene la lista de proyectos, un proyecto por línea con el siguiente formato.
+**`projects.conf`** contiene la lista de proyectos, un proyecto por línea con el siguiente formato.
 
 `nombre_del_proyecto = URL_del_proyecto`
 
-Si necesita agregar o quitar proyectos, edite **`project.conf`**.
+Si necesita agregar o quitar proyectos, edite **`projects.conf`**.
 
 **`os_translations.conf`** contiene el índice que especifia:
 1. La ubicación de las traducciones descargadas desde
