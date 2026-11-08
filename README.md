@@ -183,7 +183,7 @@ Cree una carpeta donde vaya a descargar las traducciones y descargue los archivo
 
 `git clone https://github.com/igatjens/transifex-tools.git`
 
-Asigne permisos de ejecución a los scripts con el siquiente comando.
+Asigne permisos de ejecución a los scripts con el siguiente comando.
 
 `cd transifex-tools/ && chmod +x *.sh`
 
@@ -211,12 +211,12 @@ Los archivos descargados son:
 
 Si necesita agregar o quitar proyectos, edite **`projects.conf`**.
 
-**`os_translations.conf`** contiene el índice que especifia:
+**`os_translations.conf`** contiene el índice que especifica:
 1. La ubicación de las traducciones descargadas desde
 transifex.
 2. La ubicación de las traducciones que se parcharán.
-3. El nombre de la aplicacion en transifex
-4. Si el nombre de la aplicación en transifex no conincide con el nombre de la aplicación en el sistema operativo, se agrea el nombre correcto usado en el sistema operativo.
+3. El nombre de la aplicación en transifex
+4. Si el nombre de la aplicación en transifex no coincide con el nombre de la aplicación en el sistema operativo, se agrega el nombre correcto usado en el sistema operativo.
 
 **`check_os_tranlations_config.sh`** ayuda a encontrar errores en **`os_translations.conf`**.
 
@@ -232,17 +232,17 @@ Ejecute **`backup-resources.sh`** y creará una copia de todos los proyectos en 
 
 
 ## Comparar
-Ejecure **`compare.sh`** para comparar recursos entre los respaldos y la traducción actual, y busca los recursos que tienen cambios.
+Ejecute **`compare.sh`** para comparar recursos entre los respaldos y la traducción actual, y busca los recursos que tienen cambios.
 
 
 ## Generar traducciones
-Ejetute **`generate-translations.sh`** para generar los archivos binarios .qm y .mo, estos son los archivos que se usan en el sistema.
+Ejecute **`generate-translations.sh`** para generar los archivos binarios .qm y .mo, estos son los archivos que se usan en el sistema.
 
 
 ## Parchar traducciones de Deepin
-Ejetute **`patch-translations.sh`** para respaldar los archivos binarios .qm y .mo, y luego agregar las nuevas traducciones al 
+Ejecute **`patch-translations.sh`** para respaldar los archivos binarios .qm y .mo, y luego agregar las nuevas traducciones al 
 sistema operativo y a las aplicaciones de Deepin.
 
 
-## Deshacer el úlimo parche de traducciones de Deepin
-Ejetute **`undo_last_patch-translations.sh`** para deshacer el último parche de traducciones.
+## Deshacer el último parche de traducciones de Deepin
+Ejecute **`undo_last_patch-translations.sh`** para deshacer el último parche de traducciones.
