@@ -1831,46 +1831,6 @@ resource_name          = deepin-font-manager-desktop
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-graphics-driver-manager:r:deepin-dgradrimgr-gltest]
-file_filter            = translations/deepin-graphics-driver-manager.deepin-dgradrimgr-gltest/<lang>.ts
-source_file            = translations/deepin-graphics-driver-manager.deepin-dgradrimgr-gltest/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-dgradrimgr-gltest
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-graphics-driver-manager:r:deepin-dgradrimgr-notify]
-file_filter            = translations/deepin-graphics-driver-manager.deepin-dgradrimgr-notify/<lang>.ts
-source_file            = translations/deepin-graphics-driver-manager.deepin-dgradrimgr-notify/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-dgradrimgr-notify
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-graphics-driver-manager:r:deepin-graphics-driver-manager]
-file_filter            = translations/deepin-graphics-driver-manager.deepin-graphics-driver-manager/<lang>.ts
-source_file            = translations/deepin-graphics-driver-manager.deepin-graphics-driver-manager/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-graphics-driver-manager
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-graphics-driver-manager:r:deepin-graphics-driver-manager_desktop]
-file_filter            = translations/deepin-graphics-driver-manager.deepin-graphics-driver-manager_desktop/<lang>.ts
-source_file            = translations/deepin-graphics-driver-manager.deepin-graphics-driver-manager_desktop/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-graphics-driver-manager_desktop
-replace_edited_strings = false
-keep_translations      = false
-
 [o:linuxdeepin:p:deepin-home:r:deepin-home-daemon-ts]
 file_filter            = translations/deepin-home.deepin-home-daemon-ts/<lang>.ts
 source_file            = translations/deepin-home.deepin-home-daemon-ts/en_US.ts
@@ -2248,26 +2208,6 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = deepin-deb-installer_desktop
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-phone-assistant:r:deepin-phone-assistant]
-file_filter            = translations/deepin-phone-assistant.deepin-phone-assistant/<lang>.ts
-source_file            = translations/deepin-phone-assistant.deepin-phone-assistant/en_US.ts
-source_lang            = en_US
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-phone-assistant
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-phone-assistant:r:deepin-phone-assistant-desktop]
-file_filter            = translations/deepin-phone-assistant.deepin-phone-assistant-desktop/<lang>.ts
-source_file            = translations/deepin-phone-assistant.deepin-phone-assistant-desktop/en_US.ts
-source_lang            = en_US
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-phone-assistant-desktop
 replace_edited_strings = false
 keep_translations      = false
 
