@@ -56,6 +56,16 @@ echo "Total projects: "$PROJECTS_QUANTITY
 echo "======================================="
 echo ""
 
+#tx add remote solo agrega secciones y nunca borra las de proyectos quitados de projects.conf,
+#así que se parte de un .tx/config vacío y se guarda una copia del anterior.
+#tx add remote only appends sections and never removes those of projects dropped from projects.conf,
+#so start from an empty .tx/config and keep a copy of the previous one.
+if [[ -f .tx/config ]]; then
+	CONFIG_BACKUP=".tx/config.bak_$(date +%Y-%m-%d_%H.%M.%S)"
+	mv .tx/config "$CONFIG_BACKUP"
+	echo "Previous configuration saved in $CONFIG_BACKUP"
+fi
+
 #Iniciar cuenta de transifex - #Init transifex account
 tx init
 
