@@ -15,39 +15,30 @@
 #-==============================================================================
 
 
-if [[ -z $(which diff) ]]; then
-	#statements
-	echo "The diff command is necessary to compare files."
-	echo "Install diff with the following command."
-	echo "sudo apt install diffutils"
-
-	exit 1
-fi
+#Ejecutar desde la carpeta del script - #Run from the script folder
+cd "$(dirname "$0")" || exit 1
 
 
-#Generar lista de recursos
-ls translations/ > temp_resources.txt
-#ls backup/2020-05-12_17.23/ > temp_resources.txt
+#Recursos configurados en .tx/config (los que descarga tx-download.sh)
+#Resources configured in .tx/config (the ones tx-download.sh downloads)
+TX_RESOURCES=$(grep -E '^file_filter *= *translations/' .tx/config | sed -E 's|^file_filter *= *translations/||; s|/.*$||' | sort -u)
 
-#Generar lista de recursos configurados
-#sed '1d' os_translations.conf | cut -f 1 | grep -E -v "^#" > temp_config.txt
-grep -E -v "^#" os_translations.conf | cut -f 1  > temp_config.txt
+#Recursos de os_translations.conf, sin comentarios ni líneas vacías
+#Resources in os_translations.conf, without comments or blank lines
+CONF_RESOURCES=$(grep -E -v '^ *(#|$)' os_translations.conf | cut -f 1 | sort -u)
 
-
-MISSING=$(diff temp_resources.txt temp_config.txt | grep -E ^\< | cut -d " " -f 2)
-OVER=$(diff temp_resources.txt temp_config.txt | grep -E ^\> | cut -d " " -f 2)
 
 echo "==============================================="
-echo Missing resources in os_translations.conf
+echo "Resources in .tx/config missing in os_translations.conf"
 echo "-----------------------------------------------"
-echo -e $MISSING | sed "s| |\n|g"
+comm -23 <(echo "$TX_RESOURCES") <(echo "$CONF_RESOURCES")
 echo -e "===============================================\n\n"
 
 
 echo "==============================================="
-echo Over resources in os_translations.conf
+echo "Resources in os_translations.conf that are not in .tx/config"
 echo "-----------------------------------------------"
-echo -e $OVER | sed "s| |\n|g"
+comm -13 <(echo "$TX_RESOURCES") <(echo "$CONF_RESOURCES")
 echo -e "===============================================\n\n"
 
 
@@ -146,7 +137,3 @@ for i in $( grep -E -v "^ *#|none" os_translations.conf | sed -e 's/  *//g; s/\t
 done
 
 echo -e "==============================================="
-
-
-rm temp_resources.txt
-rm temp_config.txt
