@@ -30,8 +30,30 @@ CONF_RESOURCES=$(grep -E -v '^ *(#|$)' os_translations.conf | cut -f 1 | sort -u
 
 echo "==============================================="
 echo "Resources in .tx/config missing in os_translations.conf"
+echo "(Suggested DIR_SYSTEM: only a hint found in this system, check it before using it)"
 echo "-----------------------------------------------"
-comm -23 <(echo "$TX_RESOURCES") <(echo "$CONF_RESOURCES")
+for RESOURCE in $(comm -23 <(echo "$TX_RESOURCES") <(echo "$CONF_RESOURCES")); do
+	#Nombre sin proyecto ni prefijo de rama (m20--, m23--, ...) - Name without project nor branch prefix
+	NAME=${RESOURCE#*.}
+	NAME=${NAME##*--}
+	SUGGESTION=""
+
+	#Los lanzadores (desktop) no tienen archivo de traducción propio - Launchers have no translation file of their own
+	if [[ ! $NAME =~ desktop ]]; then
+		QM=$(ls -d /usr/share/*/translations/"$NAME"_*.qm /usr/share/*/*/translations/"$NAME"_*.qm 2> /dev/null | head -n 1)
+		if [[ $QM ]]; then
+			SUGGESTION="${QM%/*}/"
+		elif ls /usr/share/locale/*/LC_MESSAGES/"$NAME".mo > /dev/null 2>&1; then
+			SUGGESTION="/usr/share/locale/ (.mo $NAME)"
+		fi
+	fi
+
+	if [[ $SUGGESTION ]]; then
+		echo "$RESOURCE  →  $SUGGESTION"
+	else
+		echo "$RESOURCE"
+	fi
+done
 echo -e "===============================================\n\n"
 
 
