@@ -4,122 +4,71 @@
 
 
 #-==============================================================================
-#-                      undo_last_patch-translations.sh
+#-                      show_patch-translations.sh
 #-
 #-  Author  : Isaías Gatjens M - Twitter @igatjens
-#-  Version : v0.2
+#-  Version : v0.3
 #-  License : Distributed under the terms of GNU GPL version 2 or later
 #-
 #-
-#-  notes   : 
+#-  notes   : Muestra los respaldos de cada archivo parchado, del más
+#-            reciente al más antiguo. No modifica nada.
+#-            Shows the backups of each patched file, newest first.
+#-            It does not change anything.
 #-==============================================================================
 
-#Obtente idiomas parchados - Get patched languages
-#ls *.qm_* | sed 's/\.qm_.*/\.qm/g' | uniq
+#Ejecutar desde la carpeta del script - #Run from the script folder
+cd "$(dirname "$0")" || exit 1
 
-#Obtener último parche - Get last patch
-#ls dde-desktop_es.qm_* | sort -r | sed -n 1p
-
-#Obtener la lista de recursos para parchar - Get the patch resource list
-
-LIST_OF_PATCH=$(grep -E -v "^ *#|none" os_translations.conf | sed -e 's/  *//g; s/\t\t*/;/g')
-
-TRANSLATIONS_DIR=$(pwd)/translations/
 MO_FILES_OS_DIR=/usr/share/locale/
+
+#Listar los archivos parchados de un recurso (los que tienen respaldo)
+#List a resource's patched files (the ones with a backup)
+#  $1 DIR_SYSTEM  $2 nombre de archivo sin extensión - file name without extension
+patched_files () {
+	local DIR_SYSTEM=$1
+	local NAME=$2
+
+	{
+		if [[ "$DIR_SYSTEM" == *LC_MESSAGES* ]]; then
+			ls -d "$DIR_SYSTEM$NAME".mo_* 2> /dev/null
+		else
+			ls -d "$DIR_SYSTEM$NAME"_*.qm_* 2> /dev/null
+		fi
+		ls -d "$MO_FILES_OS_DIR"*/LC_MESSAGES/"$NAME".mo_* 2> /dev/null
+	} | sed -E 's/\.(qm|mo)_[^/]*$/.\1/' | sort -u
+}
+
+#Obtener la lista de recursos parchados - Get the patched resource list
+LIST_OF_PATCH=$(grep -E -v "^ *#|none" os_translations.conf | sed -e 's/  *//g; s/\t\t*/;/g')
 
 COUNT=1
 TOTAL_RESOURCES=$( echo $LIST_OF_PATCH | wc -w)
 
 #Para cada recurso - For each resource
-
 for i in $LIST_OF_PATCH; do
-	#statements
-	#echo $i
-	DIR_RESOURCES=$TRANSLATIONS_DIR$(echo $i | cut -d ";" -f 1)/
-	DIR_SYSTEM=$(echo $i | cut -d ";" -f 2)
-	APP_NAME=$(echo $i | cut -d ";" -f 3)
-	FIX_APP_NAME=$(echo $i | cut -d ";" -f 4)
+
+	RESOURCE=$(echo "$i" | cut -d ";" -f 1)
+	DIR_SYSTEM=$(echo "$i" | cut -d ";" -f 2)
+	APP_NAME=$(echo "$i" | cut -d ";" -f 3)
+	FIX_APP_NAME=$(echo "$i" | cut -d ";" -f 4)
+
+	#Mismo nombre que usa patch-translations.sh - Same name patch-translations.sh uses
+	NAME=${FIX_APP_NAME:-${RESOURCE#*.}}
 
 	echo "==============================================="
-	#echo $DIR_RESOURCES
-	#echo $DIR_SYSTEM
-	echo $APP_NAME $COUNT of $TOTAL_RESOURCES
-	#echo $FIX_APP_NAME
+	echo "$APP_NAME $COUNT of $TOTAL_RESOURCES"
 	echo "-----------------------------------------------"
-	
 
-	#Si la carpeta del recurso existe - If the resource folder exists
+	PATCHED=$(patched_files "$DIR_SYSTEM" "$NAME")
 
-	if [[ -d $DIR_RESOURCES ]]; then
-		#statements
-
-
-
-		QM_FILES=$(ls *.qm 2> /dev/null)
-		MO_FOLDERS=$( ls -d */ 2> /dev/null)
-		#echo $MO_FOLDERS
-
-
-		#Si la carpeta de la aplicación existe - If the application folder exists
-		if [[ -d $DIR_SYSTEM ]]; then
-
-			cd $DIR_SYSTEM
-
-			echo $DIR_SYSTEM
-
-			LANG_PATCH=""
-
-			#Obtente idiomas parchados - Get patched languages
-			if [[ $( echo $DIR_SYSTEM | grep LC_MESSAGES ) ]]; then
-
-				FILE_NAME=""
-				if [[ $FIX_APP_NAME ]]; then
-					
-					FILE_NAME=$FIX_APP_NAME
-
-				else
-					FILE_NAME=$APP_NAME
-				fi
-
-				LANG_PATCH=$( ls $FILE_NAME.mo_* 2> /dev/null | sed 's/\.mo_.*/\.mo/g' | uniq )
-				#read teclas
-			else
-				
-				LANG_PATCH=$( ls *.qm_* 2> /dev/null | sed 's/\.qm_.*/\.qm/g' | uniq )
-			fi
-
-
-			if [[ ! $LANG_PATCH ]]; then
-
-				echo Not patch backup found
-			fi
-			
-			#echo $LANG_PATCH
-			
-			#Deshacer el últio parche - Undo the last patch
-			for j in $LANG_PATCH; do
-
-				BACKUP_PATCH=$(ls $j"_"* 2> /dev/null | sort -r )
-
-				if [[ $BACKUP_PATCH ]]; then
-
-
-					echo -e $BACKUP_PATCH | sed 's/ /\n/g'
-
-				else
-					echo Not patch backup found
-				fi
-
-			done
-
-
-		else
-			echo Error: Folder $DIR_SYSTEM does not exist.
-		fi
-
-
+	if [[ $PATCHED ]]; then
+		while read -r PATCHED_FILE; do
+			echo "$PATCHED_FILE"
+			ls -d "$PATCHED_FILE"_* 2> /dev/null | sort -r | sed 's/^/    /'
+		done <<< "$PATCHED"
 	else
-		echo Error: Folder $DIR_RESOURCES does not exist.
+		echo "No patch backup found"
 	fi
 
 	echo -e "===============================================\n\n"
