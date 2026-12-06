@@ -131,9 +131,13 @@ Run **`generate-translations.sh`** to generate the .qm and .mo binary files, the
 Run **`patch-translations.sh`** to back up the .qm and .mo binary files, and then add the new translations to the
 operating system and Deepin applications.
 
+Each replaced system file is saved next to it as `<file>_<date>`. Files that are already identical are left alone, so running the patch again does not pile up backups.
+
+Run **`show_patch-translations.sh`** to list the patched files and their backups, newest first.
+
 
 ## Undo the last Deepin translation patch
-Run **`undo_last_patch-translations.sh`** to undo the last translation patch.
+Run **`undo_last_patch-translations.sh`** to undo the last translation patch. Each run goes back one step: it restores the latest backup of every patched file.
 
 
 
@@ -243,6 +247,10 @@ Ejecute **`generate-translations.sh`** para generar los archivos binarios .qm y 
 Ejecute **`patch-translations.sh`** para respaldar los archivos binarios .qm y .mo, y luego agregar las nuevas traducciones al 
 sistema operativo y a las aplicaciones de Deepin.
 
+Cada archivo del sistema que se reemplaza se guarda a su lado como `<archivo>_<fecha>`. Los archivos que ya son idénticos no se tocan, así que volver a parchar no acumula respaldos.
+
+Ejecute **`show_patch-translations.sh`** para ver los archivos parchados y sus respaldos, del más reciente al más antiguo.
+
 
 ## Deshacer el último parche de traducciones de Deepin
-Ejecute **`undo_last_patch-translations.sh`** para deshacer el último parche de traducciones.
+Ejecute **`undo_last_patch-translations.sh`** para deshacer el último parche de traducciones. Cada ejecución retrocede un paso: restaura el respaldo más reciente de cada archivo parchado.
