@@ -1,46 +1,6 @@
 [main]
 host = https://app.transifex.com
 
-[o:linuxdeepin:p:dde-kwin:r:dde-kwin-xcb]
-file_filter            = translations/dde-kwin.dde-kwin-xcb/<lang>.ts
-source_file            = translations/dde-kwin.dde-kwin-xcb/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = dde-kwin-xcb
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:dde-kwin:r:multitask-desktop]
-file_filter            = translations/dde-kwin.multitask-desktop/<lang>.ts
-source_file            = translations/dde-kwin.multitask-desktop/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = multitask-desktop
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:dde-kwin:r:multitasking]
-file_filter            = translations/dde-kwin.multitasking/<lang>.ts
-source_file            = translations/dde-kwin.multitasking/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = multitasking
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:dde-kwin:r:splitmenu]
-file_filter            = translations/dde-kwin.splitmenu/<lang>.ts
-source_file            = translations/dde-kwin.splitmenu/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = splitmenu
-replace_edited_strings = false
-keep_translations      = false
-
 [o:linuxdeepin:p:deepin-album:r:deepin-album]
 file_filter            = translations/deepin-album.deepin-album/<lang>.ts
 source_file            = translations/deepin-album.deepin-album/en.ts
@@ -2238,26 +2198,6 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = dde-printer-helper
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-repair:r:deepin-repair-toolsts]
-file_filter            = translations/deepin-repair.deepin-repair-toolsts/<lang>.ts
-source_file            = translations/deepin-repair.deepin-repair-toolsts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-repair-tools.ts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-repair:r:deepin-repair-toolsts_desktop]
-file_filter            = translations/deepin-repair.deepin-repair-toolsts_desktop/<lang>.ts
-source_file            = translations/deepin-repair.deepin-repair-toolsts_desktop/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-repair-toolsts_desktop
 replace_edited_strings = false
 keep_translations      = false
 
