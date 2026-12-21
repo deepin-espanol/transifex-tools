@@ -69,7 +69,7 @@ for i in $LIST_OF_PATCH; do
 	GENERATED_NAME=${RESOURCE#*.}
 
 	echo "==============================================="
-	echo "$APP_NAME $COUNT of $TOTAL_RESOURCES"
+	echo "${FIX_APP_NAME:-$APP_NAME} $COUNT of $TOTAL_RESOURCES"
 	echo "-----------------------------------------------"
 
 	if [[ ! -d "$DIR_RESOURCES" ]]; then
