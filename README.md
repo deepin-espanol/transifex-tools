@@ -106,11 +106,13 @@ transifex.
 3. The name of the application in transifex
 4. If the name of the application in transifex does not match the name of the application in the operating system, the correct name used in the operating system is added.
 
-**`check_os_tranlations_config.sh`** helps find errors in **`os_translations.conf`**.
+Many resources that Transifex syncs from GitHub have a hash as their name, for example `deepin-music.eb7977c74e7ed6dbb461f58b48c8cbc9`. Their real name is in the `resource_name` line of `.tx/config` (`translations/deepin-music_en_US.ts (master)`). For these resources, column 3 is the hash and column 4 (FIX_APP_NAME) is required, so the files are installed as `deepin-music_es.qm` and not with the hash name. When an application has both an old resource and one synced from GitHub, use the one that matches the installed version.
+
+**`check_os_tranlations_config.sh`** helps find errors in **`os_translations.conf`**. For hash resources it shows the real name next to them, for example `deepin-album.3c67c590… (deepin-album)`.
 
 
 ## Download translations
-Run **`tx-download.sh`** to download translations for all projects.
+Run **`tx-download.sh`** to download translations for all projects. Press **I** to download only the resources that are installed in the system (those with a destination in **`os_translations.conf`**).
 
 Translations are downloaded to the folder **`translations`**.
 
@@ -222,11 +224,13 @@ transifex.
 3. El nombre de la aplicación en transifex
 4. Si el nombre de la aplicación en transifex no coincide con el nombre de la aplicación en el sistema operativo, se agrega el nombre correcto usado en el sistema operativo.
 
-**`check_os_tranlations_config.sh`** ayuda a encontrar errores en **`os_translations.conf`**.
+Muchos recursos que Transifex sincroniza desde GitHub tienen un hash como nombre, por ejemplo `deepin-music.eb7977c74e7ed6dbb461f58b48c8cbc9`. Su nombre real está en la línea `resource_name` de `.tx/config` (`translations/deepin-music_en_US.ts (master)`). En estos recursos la columna 3 es el hash y la columna 4 (FIX_APP_NAME) es obligatoria, para que los archivos se instalen como `deepin-music_es.qm` y no con el nombre hash. Si una aplicación tiene un recurso antiguo y otro sincronizado desde GitHub, use el que corresponda a la versión instalada.
+
+**`check_os_tranlations_config.sh`** ayuda a encontrar errores en **`os_translations.conf`**. En los recursos hash muestra al lado su nombre real, por ejemplo `deepin-album.3c67c590… (deepin-album)`.
 
 
 ## Descargar traducciones
-Ejecute **`tx-download.sh`** para descargar las traducciones de todos los proyectos.
+Ejecute **`tx-download.sh`** para descargar las traducciones de todos los proyectos. Pulse **I** para descargar solo los recursos que se instalan en el sistema (los que tienen destino en **`os_translations.conf`**).
 
 Las traducciones se descargan en la carpeta **`translations`**.
 
