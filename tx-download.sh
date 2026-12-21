@@ -66,9 +66,10 @@ echo "======================================="
 echo ""
 echo -e "Do you want to download them?
 ---------------------------------------
+I) Download only the resources that are installed (they have a DIR_SYSTEM in os_translations.conf).
 N) Do not download and exit.
 
-ENTER to continue."
+ENTER to download all of them."
 
 EXIT=0
 read EXIT
@@ -76,6 +77,12 @@ read EXIT
 if [[ "$EXIT" == "n"  ]] || [[ "$EXIT" == "N"  ]]; then
 	#statements
 	exit 0
+elif [[ "$EXIT" == "i"  ]] || [[ "$EXIT" == "I"  ]]; then
+	#Solo los recursos con destino en os_translations.conf - Only resources with a destination in os_translations.conf
+	INSTALLABLE=$(grep -E -v "^ *#|none" os_translations.conf | cut -f 1 | sed 's/ //g' | grep . | sort -u)
+	RESOURCES_LIST=$(comm -12 <(echo "$RESOURCES_LIST" | sed "s| |\n|g" | sort -u) <(echo "$INSTALLABLE"))
+	RESOURCES_QUANTITY=$( echo $RESOURCES_LIST | wc -w )
+	echo -e "\nInstallable resources: $RESOURCES_QUANTITY\n"
 fi
 
 #Descargar cada recurso - #Download each resource

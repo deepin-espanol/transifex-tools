@@ -28,19 +28,50 @@ TX_RESOURCES=$(grep -E '^file_filter *= *translations/' .tx/config | sed -E 's|^
 CONF_RESOURCES=$(grep -E -v '^ *(#|$)' os_translations.conf | cut -f 1 | sort -u)
 
 
+#Nombre legible de cada recurso: <carpeta><TAB><nombre>. Los recursos que vienen de la
+#integración con GitHub tienen un slug hash, así que el nombre se saca de resource_name:
+#"translations/deepin-music_en_US.ts (master)" → deepin-music
+#Readable name of each resource: <folder><TAB><name>. Resources coming from the GitHub
+#integration have a hash slug, so the name is taken from resource_name.
+TX_NAMES=$(awk '
+	/^file_filter/ { folder = $0; sub(/^file_filter *= *translations\//, "", folder); sub(/\/.*$/, "", folder) }
+	/^resource_name/ {
+		name = $0; sub(/^resource_name *= */, "", name)
+		slug = folder; sub(/^[^.]*\./, "", slug)
+		if (slug !~ /^[0-9a-f]{32}$/) next
+		branch = ""
+		if (match(name, / *\((branch +)?[^)]*\)$/)) {
+			branch = substr(name, RSTART, RLENGTH); name = substr(name, 1, RSTART - 1)
+			sub(/^ *\((branch +)?/, "", branch); sub(/\)$/, "", branch)
+		}
+		sub(/^.*\//, "", name); sub(/\.[^.]*$/, "", name); sub(/_en(_[A-Z][A-Z])?$/, "", name)
+		if (branch != "" && branch != "master") name = name " (" branch ")"
+		print folder "\t" name
+	}' .tx/config)
+
+
 echo "==============================================="
 echo "Resources in .tx/config missing in os_translations.conf"
 echo "(Suggested DIR_SYSTEM: only a hint found in this system, check it before using it)"
+echo "(Hash resources: the name comes from the source file; set FIX_APP_NAME to it)"
 echo "-----------------------------------------------"
 for RESOURCE in $(comm -23 <(echo "$TX_RESOURCES") <(echo "$CONF_RESOURCES")); do
 	#Nombre sin proyecto ni prefijo de rama (m20--, m23--, ...) - Name without project nor branch prefix
 	NAME=${RESOURCE#*.}
 	NAME=${NAME##*--}
+	LABEL=""
+
+	#Recurso con slug hash: usar el nombre del archivo de origen - Hash slug: use the source file name
+	SOURCE_NAME=$(awk -F '\t' -v r="$RESOURCE" '$1 == r { print $2; exit }' <<< "$TX_NAMES")
+	if [[ $SOURCE_NAME ]]; then
+		NAME=${SOURCE_NAME%% (*}
+		LABEL=" ($SOURCE_NAME)"
+	fi
 	SUGGESTION=""
 
 	#Los lanzadores (desktop) no tienen archivo de traducción propio - Launchers have no translation file of their own
 	if [[ ! $NAME =~ desktop ]]; then
-		QM=$(ls -d /usr/share/*/translations/"$NAME"_*.qm /usr/share/*/*/translations/"$NAME"_*.qm 2> /dev/null | head -n 1)
+		QM=$(ls -d /usr/share/*/translations/"$NAME"_*.qm /usr/share/*/*/translations/"$NAME"_*.qm /usr/share/*/translations/*/"$NAME"_*.qm 2> /dev/null | head -n 1)
 		if [[ $QM ]]; then
 			SUGGESTION="${QM%/*}/"
 		elif ls /usr/share/locale/*/LC_MESSAGES/"$NAME".mo > /dev/null 2>&1; then
@@ -49,9 +80,9 @@ for RESOURCE in $(comm -23 <(echo "$TX_RESOURCES") <(echo "$CONF_RESOURCES")); d
 	fi
 
 	if [[ $SUGGESTION ]]; then
-		echo "$RESOURCE  →  $SUGGESTION"
+		echo "$RESOURCE$LABEL  →  $SUGGESTION"
 	else
-		echo "$RESOURCE"
+		echo "$RESOURCE$LABEL"
 	fi
 done
 echo -e "===============================================\n\n"
