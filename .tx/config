@@ -1,6 +1,26 @@
 [main]
 host = https://app.transifex.com
 
+[o:linuxdeepin:p:deepin-album:r:3c67c590e666419e51852a377d333726]
+file_filter            = translations/deepin-album.3c67c590e666419e51852a377d333726/<lang>.ts
+source_file            = translations/deepin-album.3c67c590e666419e51852a377d333726/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src/translations/deepin-album.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-album:r:70af8f024bffef46cd654ad36843d5fe]
+file_filter            = translations/deepin-album.70af8f024bffef46cd654ad36843d5fe/<lang>.ts
+source_file            = translations/deepin-album.70af8f024bffef46cd654ad36843d5fe/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-album:r:deepin-album]
 file_filter            = translations/deepin-album.deepin-album/<lang>.ts
 source_file            = translations/deepin-album.deepin-album/en.ts
@@ -8,6 +28,16 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = deepin-album
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-album:r:deepin-album_desktop]
+file_filter            = translations/deepin-album.deepin-album_desktop/<lang>.ts
+source_file            = translations/deepin-album.deepin-album_desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
 replace_edited_strings = false
 keep_translations      = false
 
@@ -38,6 +68,66 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = m23--deepin-album_desktop
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-archive-manager:r:268bd03984568dafdc517e85fb27dacc]
+file_filter            = translations/deepin-archive-manager.268bd03984568dafdc517e85fb27dacc/<lang>.ts
+source_file            = translations/deepin-archive-manager.268bd03984568dafdc517e85fb27dacc/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-compressor.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-archive-manager:r:374b8240b64f07b11632f0401cad7b53]
+file_filter            = translations/deepin-archive-manager.374b8240b64f07b11632f0401cad7b53/<lang>.ts
+source_file            = translations/deepin-archive-manager.374b8240b64f07b11632f0401cad7b53/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations..multiextract/conf.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-archive-manager:r:4d2049f7f81bf1ff9235ecf54ed096c1]
+file_filter            = translations/deepin-archive-manager.4d2049f7f81bf1ff9235ecf54ed096c1/<lang>.ts
+source_file            = translations/deepin-archive-manager.4d2049f7f81bf1ff9235ecf54ed096c1/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations..singleextract/conf.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-archive-manager:r:4e8de1f89bff632e301b83244930ae6b]
+file_filter            = translations/deepin-archive-manager.4e8de1f89bff632e301b83244930ae6b/<lang>.ts
+source_file            = translations/deepin-archive-manager.4e8de1f89bff632e301b83244930ae6b/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations..multicompress/conf.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-archive-manager:r:67435136fd4a1c06955deace84e2627c]
+file_filter            = translations/deepin-archive-manager.67435136fd4a1c06955deace84e2627c/<lang>.ts
+source_file            = translations/deepin-archive-manager.67435136fd4a1c06955deace84e2627c/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-archive-manager:r:98ae8f5f43cdb6ee95bfa41d8eec4aad]
+file_filter            = translations/deepin-archive-manager.98ae8f5f43cdb6ee95bfa41d8eec4aad/<lang>.ts
+source_file            = translations/deepin-archive-manager.98ae8f5f43cdb6ee95bfa41d8eec4aad/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations..singlecompress/conf.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -101,6 +191,26 @@ resource_name          = deepin-archive-manager-desktop-ts
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-boot-maker:r:34166b204fcb7d08c4ab6b76d212002c]
+file_filter            = translations/deepin-boot-maker.34166b204fcb7d08c4ab6b76d212002c/<lang>.ts
+source_file            = translations/deepin-boot-maker.34166b204fcb7d08c4ab6b76d212002c/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-boot-maker:r:3ad823c17b908ee2e11867d21b6583cb]
+file_filter            = translations/deepin-boot-maker.3ad823c17b908ee2e11867d21b6583cb/<lang>.ts
+source_file            = translations/deepin-boot-maker.3ad823c17b908ee2e11867d21b6583cb/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src/translations/deepin-boot-maker.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-boot-maker:r:deepin-boot-maker-desktop-ts]
 file_filter            = translations/deepin-boot-maker.deepin-boot-maker-desktop-ts/<lang>.ts
 source_file            = translations/deepin-boot-maker.deepin-boot-maker-desktop-ts/en.ts
@@ -141,6 +251,16 @@ resource_name          = deepin-browser-desktop-ts
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-calculator:r:2df5a915ee52d366569d5875779c78d3]
+file_filter            = translations/deepin-calculator.2df5a915ee52d366569d5875779c78d3/<lang>.ts
+source_file            = translations/deepin-calculator.2df5a915ee52d366569d5875779c78d3/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-calculator:r:deepin-calculator]
 file_filter            = translations/deepin-calculator.deepin-calculator/<lang>.ts
 source_file            = translations/deepin-calculator.deepin-calculator/en.ts
@@ -158,6 +278,26 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = deepin-calculator-desktop
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-calculator:r:f9fc7f85454d622e25beab062560262e]
+file_filter            = translations/deepin-calculator.f9fc7f85454d622e25beab062560262e/<lang>.ts
+source_file            = translations/deepin-calculator.f9fc7f85454d622e25beab062560262e/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-calculator.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-camera:r:d12e399c782c32a4eaae13a8120d09b1]
+file_filter            = translations/deepin-camera.d12e399c782c32a4eaae13a8120d09b1/<lang>.ts
+source_file            = translations/deepin-camera.d12e399c782c32a4eaae13a8120d09b1/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = src/translations/deepin-camera_en_US.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -181,83 +321,543 @@ resource_name          = desktop-ts
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:dde-calendar]
-file_filter            = translations/deepin-desktop-environment.dde-calendar/<lang>.ts
-source_file            = translations/deepin-desktop-environment.dde-calendar/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:04bf15f9f9aacca8310cf5421a5da817]
+file_filter            = translations/deepin-desktop-environment.04bf15f9f9aacca8310cf5421a5da817/<lang>.ts
+source_file            = translations/deepin-desktop-environment.04bf15f9f9aacca8310cf5421a5da817/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = dde-calendar
+resource_name          = translations/dde-clipboard.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:dde-calendar-service]
-file_filter            = translations/deepin-desktop-environment.dde-calendar-service/<lang>.ts
-source_file            = translations/deepin-desktop-environment.dde-calendar-service/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:0766b57663621587d28ce3eb90c1e473]
+file_filter            = translations/deepin-desktop-environment.0766b57663621587d28ce3eb90c1e473/<lang>.ts
+source_file            = translations/deepin-desktop-environment.0766b57663621587d28ce3eb90c1e473/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = dde-calendar-service
+resource_name          = src..translations/org.deepin.dde.keybinding_en.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:dde-calendar_desktop]
-file_filter            = translations/deepin-desktop-environment.dde-calendar_desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.dde-calendar_desktop/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:0c481cb63f3e4ee955e3ebfbcd2209de]
+file_filter            = translations/deepin-desktop-environment.0c481cb63f3e4ee955e3ebfbcd2209de/<lang>.ts
+source_file            = translations/deepin-desktop-environment.0c481cb63f3e4ee955e3ebfbcd2209de/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = dde-calendar_desktop
+resource_name          = shell-launcher-applet/translations/org.deepin.ds.dock.launcherapplet.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:dde-control-center]
-file_filter            = translations/deepin-desktop-environment.dde-control-center/<lang>.ts
-source_file            = translations/deepin-desktop-environment.dde-control-center/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:17163943281bef353a55ac2196a90545]
+file_filter            = translations/deepin-desktop-environment.17163943281bef353a55ac2196a90545/<lang>.po
+source_file            = translations/deepin-desktop-environment.17163943281bef353a55ac2196a90545/en.po
 source_lang            = en
-type                   = QT
+type                   = PO
 minimum_perc           = 0
-resource_name          = dde-control-center_en.ts
+resource_name          = locale/lastore-daemon.pot (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:dde-control-center-desktop]
-file_filter            = translations/deepin-desktop-environment.dde-control-center-desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.dde-control-center-desktop/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:20c1dc1226a55f677a28716ada78a043]
+file_filter            = translations/deepin-desktop-environment.20c1dc1226a55f677a28716ada78a043/<lang>.ts
+source_file            = translations/deepin-desktop-environment.20c1dc1226a55f677a28716ada78a043/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = desktop.ts
+resource_name          = plugins..translations/dde-dock.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:dde-control-center-keyboard_language]
-file_filter            = translations/deepin-desktop-environment.dde-control-center-keyboard_language/<lang>.ts
-source_file            = translations/deepin-desktop-environment.dde-control-center-keyboard_language/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:2321107e4b08f0506c8297afda4de87c]
+file_filter            = translations/deepin-desktop-environment.2321107e4b08f0506c8297afda4de87c/<lang>.ts
+source_file            = translations/deepin-desktop-environment.2321107e4b08f0506c8297afda4de87c/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = keyboard_language_en.ts
+resource_name          = src..translations/trayplugin-loader.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:dde-control-conter-domain]
-file_filter            = translations/deepin-desktop-environment.dde-control-conter-domain/<lang>.ts
-source_file            = translations/deepin-desktop-environment.dde-control-conter-domain/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:243e74a6f619af8543aee6a2febffe80]
+file_filter            = translations/deepin-desktop-environment.243e74a6f619af8543aee6a2febffe80/<lang>.ts
+source_file            = translations/deepin-desktop-environment.243e74a6f619af8543aee6a2febffe80/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = dde-control-conter-domain
+resource_name          = misc..org.deepin.dde.accounts.policy/policy.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:dde-grand-search]
-file_filter            = translations/deepin-desktop-environment.dde-grand-search/<lang>.ts
-source_file            = translations/deepin-desktop-environment.dde-grand-search/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:2596aa8c64bbec05025deafa903653b1]
+file_filter            = translations/deepin-desktop-environment.2596aa8c64bbec05025deafa903653b1/<lang>.ts
+source_file            = translations/deepin-desktop-environment.2596aa8c64bbec05025deafa903653b1/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = dde-grand-search
+resource_name          = translations/dde-grand-search.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:25d4b0b8070360022607ef6938eef4cf]
+file_filter            = translations/deepin-desktop-environment.25d4b0b8070360022607ef6938eef4cf/<lang>.ts
+source_file            = translations/deepin-desktop-environment.25d4b0b8070360022607ef6938eef4cf/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-session-ui.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:2613611d0be449d3ec0e158f04862bec]
+file_filter            = translations/deepin-desktop-environment.2613611d0be449d3ec0e158f04862bec/<lang>.ts
+source_file            = translations/deepin-desktop-environment.2613611d0be449d3ec0e158f04862bec/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = panels..translations/org.deepin.ds.notificationbubble.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:278a54ffad498280bfe8db307a6cd45f]
+file_filter            = translations/deepin-desktop-environment.278a54ffad498280bfe8db307a6cd45f/<lang>.ts
+source_file            = translations/deepin-desktop-environment.278a54ffad498280bfe8db307a6cd45f/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-data-transfer/deepin-data-transfer.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:2e846f384d5e215f89b1a04f5dddc24f]
+file_filter            = translations/deepin-desktop-environment.2e846f384d5e215f89b1a04f5dddc24f/<lang>.ts
+source_file            = translations/deepin-desktop-environment.2e846f384d5e215f89b1a04f5dddc24f/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-cooperation-desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:332dacad18d2b1a048dba06b5c1f0293]
+file_filter            = translations/deepin-desktop-environment.332dacad18d2b1a048dba06b5c1f0293/<lang>.ts
+source_file            = translations/deepin-desktop-environment.332dacad18d2b1a048dba06b5c1f0293/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-control-center_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:36bb4adf32c6c147bf82b5a454b37051]
+file_filter            = translations/deepin-desktop-environment.36bb4adf32c6c147bf82b5a454b37051/<lang>.ts
+source_file            = translations/deepin-desktop-environment.36bb4adf32c6c147bf82b5a454b37051/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = customscreensaver..translations/deepin-custom-screensaver.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:370fb988834b680145c35e741cfc2ef6]
+file_filter            = translations/deepin-desktop-environment.370fb988834b680145c35e741cfc2ef6/<lang>.ts
+source_file            = translations/deepin-desktop-environment.370fb988834b680145c35e741cfc2ef6/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = panels..translations/org.deepin.ds.notificationcenter.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:3a6c9baf18649f487b478cac46f08a15]
+file_filter            = translations/deepin-desktop-environment.3a6c9baf18649f487b478cac46f08a15/<lang>.ts
+source_file            = translations/deepin-desktop-environment.3a6c9baf18649f487b478cac46f08a15/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = dock-hotspot-plugin/translations/dock-hotspot-plugin_en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:3d4dca4f95cbc2f5e4530c58055c7fbe]
+file_filter            = translations/deepin-desktop-environment.3d4dca4f95cbc2f5e4530c58055c7fbe/<lang>.ts
+source_file            = translations/deepin-desktop-environment.3d4dca4f95cbc2f5e4530c58055c7fbe/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src/translations/dde-network-core_en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:415aed4556e79db53d024bfcacadc8fe]
+file_filter            = translations/deepin-desktop-environment.415aed4556e79db53d024bfcacadc8fe/<lang>.ts
+source_file            = translations/deepin-desktop-environment.415aed4556e79db53d024bfcacadc8fe/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-cooperation/dde-cooperation.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:46e4fa0e8a44749987eed816ceee3395]
+file_filter            = translations/deepin-desktop-environment.46e4fa0e8a44749987eed816ceee3395/<lang>.ts
+source_file            = translations/deepin-desktop-environment.46e4fa0e8a44749987eed816ceee3395/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = panels..translations/org.deepin.ds.dock.multitaskview.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:4cb8e805352a3f46ce17e4b339e657ec]
+file_filter            = translations/deepin-desktop-environment.4cb8e805352a3f46ce17e4b339e657ec/<lang>.ts
+source_file            = translations/deepin-desktop-environment.4cb8e805352a3f46ce17e4b339e657ec/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/dock-update-plugin_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:4ea171636f1b3b620948addfb330f0d9]
+file_filter            = translations/deepin-desktop-environment.4ea171636f1b3b620948addfb330f0d9/<lang>.ts
+source_file            = translations/deepin-desktop-environment.4ea171636f1b3b620948addfb330f0d9/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:4ee9b7d8a127ada28b457a1de27fe96b]
+file_filter            = translations/deepin-desktop-environment.4ee9b7d8a127ada28b457a1de27fe96b/<lang>.ts
+source_file            = translations/deepin-desktop-environment.4ee9b7d8a127ada28b457a1de27fe96b/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = misc..org.deepin.dcc.insider.dm-switch.policy/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:4f2e31d1724caf9d4c44932229926cf4]
+file_filter            = translations/deepin-desktop-environment.4f2e31d1724caf9d4c44932229926cf4/<lang>.po
+source_file            = translations/deepin-desktop-environment.4f2e31d1724caf9d4c44932229926cf4/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = misc/po/dde-daemon.pot (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:58e1e70781dc390d3cd6be0632a841d8]
+file_filter            = translations/deepin-desktop-environment.58e1e70781dc390d3cd6be0632a841d8/<lang>.ts
+source_file            = translations/deepin-desktop-environment.58e1e70781dc390d3cd6be0632a841d8/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = panels..translations/org.deepin.ds.dock.taskmanager.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:5c4e427eeb128e2429474b4577833149]
+file_filter            = translations/deepin-desktop-environment.5c4e427eeb128e2429474b4577833149/<lang>.ts
+source_file            = translations/deepin-desktop-environment.5c4e427eeb128e2429474b4577833149/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = network-service-plugin/translations/network-service-plugin_en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:6266c10022d26e548b3f7324f3af75c6]
+file_filter            = translations/deepin-desktop-environment.6266c10022d26e548b3f7324f3af75c6/<lang>.ts
+source_file            = translations/deepin-desktop-environment.6266c10022d26e548b3f7324f3af75c6/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-calendar_en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:6578ea58a3adcecb31966471370fa0ba]
+file_filter            = translations/deepin-desktop-environment.6578ea58a3adcecb31966471370fa0ba/<lang>.ts
+source_file            = translations/deepin-desktop-environment.6578ea58a3adcecb31966471370fa0ba/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = misc..translations/xdg-desktop-portal-dde_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:68df25e3e58bce422c99cddd525bbf36]
+file_filter            = translations/deepin-desktop-environment.68df25e3e58bce422c99cddd525bbf36/<lang>.ts
+source_file            = translations/deepin-desktop-environment.68df25e3e58bce422c99cddd525bbf36/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = panels..translations/org.deepin.ds.osd.default.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:6d0f6b10f2193a64c169f1d0911be362]
+file_filter            = translations/deepin-desktop-environment.6d0f6b10f2193a64c169f1d0911be362/<lang>.ts
+source_file            = translations/deepin-desktop-environment.6d0f6b10f2193a64c169f1d0911be362/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/plugin-power-session_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:6d1316079694b65ce22d0f3597ebc751]
+file_filter            = translations/deepin-desktop-environment.6d1316079694b65ce22d0f3597ebc751/<lang>.ts
+source_file            = translations/deepin-desktop-environment.6d1316079694b65ce22d0f3597ebc751/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = dss-network-plugin/translations/dss-network-plugin_en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:6f259b4c172a97720fe771ccd9c4b2ab]
+file_filter            = translations/deepin-desktop-environment.6f259b4c172a97720fe771ccd9c4b2ab/<lang>.ts
+source_file            = translations/deepin-desktop-environment.6f259b4c172a97720fe771ccd9c4b2ab/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-polkit-agent.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:710f75824b1e5e7b9790b70d5261ce48]
+file_filter            = translations/deepin-desktop-environment.710f75824b1e5e7b9790b70d5261ce48/<lang>.ts
+source_file            = translations/deepin-desktop-environment.710f75824b1e5e7b9790b70d5261ce48/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/update_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:73b91738e261baa3511f5e5d19a31a2b]
+file_filter            = translations/deepin-desktop-environment.73b91738e261baa3511f5e5d19a31a2b/<lang>.po
+source_file            = translations/deepin-desktop-environment.73b91738e261baa3511f5e5d19a31a2b/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = i18n/dummyapp-wpsoffice.pot (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:790070f1ab9f80d4045687ae7eeafc05]
+file_filter            = translations/deepin-desktop-environment.790070f1ab9f80d4045687ae7eeafc05/<lang>.ts
+source_file            = translations/deepin-desktop-environment.790070f1ab9f80d4045687ae7eeafc05/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/private-lastore-tray_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:794da9ef6e6e103c5c43b042fbb9bd97]
+file_filter            = translations/deepin-desktop-environment.794da9ef6e6e103c5c43b042fbb9bd97/<lang>.ts
+source_file            = translations/deepin-desktop-environment.794da9ef6e6e103c5c43b042fbb9bd97/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = panels..translations/org.deepin.ds.dock.showdesktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:79b0c2ecb0bc02ad2ad2dc61cd6d839d]
+file_filter            = translations/deepin-desktop-environment.79b0c2ecb0bc02ad2ad2dc61cd6d839d/<lang>.ts
+source_file            = translations/deepin-desktop-environment.79b0c2ecb0bc02ad2ad2dc61cd6d839d/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = misc..org.deepin.dde.daemon.system.policy/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:7b6846181f3a648d8293f3e4693d31cc]
+file_filter            = translations/deepin-desktop-environment.7b6846181f3a648d8293f3e4693d31cc/<lang>.ts
+source_file            = translations/deepin-desktop-environment.7b6846181f3a648d8293f3e4693d31cc/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-session-shell_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:802e7c8a992d85d82a6b0e3f0f83249e]
+file_filter            = translations/deepin-desktop-environment.802e7c8a992d85d82a6b0e3f0f83249e/<lang>.ts
+source_file            = translations/deepin-desktop-environment.802e7c8a992d85d82a6b0e3f0f83249e/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = tools..translations/dde-login-reminder.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:85e9ee7d8a9c82af00e8e8761a0aa93c]
+file_filter            = translations/deepin-desktop-environment.85e9ee7d8a9c82af00e8e8761a0aa93c/<lang>.ts
+source_file            = translations/deepin-desktop-environment.85e9ee7d8a9c82af00e8e8761a0aa93c/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:9259a90cdf32007aea2846f902acd883]
+file_filter            = translations/deepin-desktop-environment.9259a90cdf32007aea2846f902acd883/<lang>.ts
+source_file            = translations/deepin-desktop-environment.9259a90cdf32007aea2846f902acd883/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = dock-network-plugin/translations/dock-network-plugin_en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:99869d1c8e161cea1e03ebdacf05425f]
+file_filter            = translations/deepin-desktop-environment.99869d1c8e161cea1e03ebdacf05425f/<lang>.ts
+source_file            = translations/deepin-desktop-environment.99869d1c8e161cea1e03ebdacf05425f/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = misc..org.deepin.dde.grub2.policy/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:a07ae48d24f2a19611cd31a4d575cef8]
+file_filter            = translations/deepin-desktop-environment.a07ae48d24f2a19611cd31a4d575cef8/<lang>.ts
+source_file            = translations/deepin-desktop-environment.a07ae48d24f2a19611cd31a4d575cef8/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/org.deepin.dde.shortcut.dde-app_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:a46960a1e33f7a3e58df833eca3b39bf]
+file_filter            = translations/deepin-desktop-environment.a46960a1e33f7a3e58df833eca3b39bf/<lang>.ts
+source_file            = translations/deepin-desktop-environment.a46960a1e33f7a3e58df833eca3b39bf/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/dde-rollback_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:b754c52dd1ae0cba257ec8207b40e718]
+file_filter            = translations/deepin-desktop-environment.b754c52dd1ae0cba257ec8207b40e718/<lang>.ts
+source_file            = translations/deepin-desktop-environment.b754c52dd1ae0cba257ec8207b40e718/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/fcitx5configtool_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:ba0d8d02ba70d7f954ec191e4d0303be]
+file_filter            = translations/deepin-desktop-environment.ba0d8d02ba70d7f954ec191e4d0303be/<lang>.ts
+source_file            = translations/deepin-desktop-environment.ba0d8d02ba70d7f954ec191e4d0303be/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = plugins..translations/login-gesture_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:c0be9e377696cb8d3d4298f6b392e5b0]
+file_filter            = translations/deepin-desktop-environment.c0be9e377696cb8d3d4298f6b392e5b0/<lang>.ts
+source_file            = translations/deepin-desktop-environment.c0be9e377696cb8d3d4298f6b392e5b0/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = panels..translations/org.deepin.ds.osd.windoweffect.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:c7da801e5235021a92eb9c1bf752ac16]
+file_filter            = translations/deepin-desktop-environment.c7da801e5235021a92eb9c1bf752ac16/<lang>.ts
+source_file            = translations/deepin-desktop-environment.c7da801e5235021a92eb9c1bf752ac16/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = dcc-network/translations/network_en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:d7174d6b5ff31870409aec7bc0c26f05]
+file_filter            = translations/deepin-desktop-environment.d7174d6b5ff31870409aec7bc0c26f05/<lang>.ts
+source_file            = translations/deepin-desktop-environment.d7174d6b5ff31870409aec7bc0c26f05/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = panels..translations/org.deepin.ds.dock.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:dcc-deepinid-plugin]
+file_filter            = translations/deepin-desktop-environment.dcc-deepinid-plugin/<lang>.ts
+source_file            = translations/deepin-desktop-environment.dcc-deepinid-plugin/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = dcc-deepinid-plugin.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:dde-ab-recovery]
+file_filter            = translations/deepin-desktop-environment.dde-ab-recovery/<lang>.ts
+source_file            = translations/deepin-desktop-environment.dde-ab-recovery/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = recovery_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:dde-control-center-reset-password-dialog]
+file_filter            = translations/deepin-desktop-environment.dde-control-center-reset-password-dialog/<lang>.ts
+source_file            = translations/deepin-desktop-environment.dde-control-center-reset-password-dialog/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = reset-password-dialog_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:dde-daemon-accounts-policyts]
+file_filter            = translations/deepin-desktop-environment.dde-daemon-accounts-policyts/<lang>.ts
+source_file            = translations/deepin-desktop-environment.dde-daemon-accounts-policyts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = policy.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:dde-daemon-fprintd-policyts]
+file_filter            = translations/deepin-desktop-environment.dde-daemon-fprintd-policyts/<lang>.ts
+source_file            = translations/deepin-desktop-environment.dde-daemon-fprintd-policyts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = policy.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:dde-daemon-grub2-policyts]
+file_filter            = translations/deepin-desktop-environment.dde-daemon-grub2-policyts/<lang>.ts
+source_file            = translations/deepin-desktop-environment.dde-daemon-grub2-policyts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = policy.ts
 replace_edited_strings = false
 keep_translations      = false
 
@@ -268,6 +868,16 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = dde-introduction
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:dde-introduction-desktop]
+file_filter            = translations/deepin-desktop-environment.dde-introduction-desktop/<lang>.ts
+source_file            = translations/deepin-desktop-environment.dde-introduction-desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
 replace_edited_strings = false
 keep_translations      = false
 
@@ -291,63 +901,43 @@ resource_name          = dde-online-accounts-plugin
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:deepin--dde-ab-recovery]
-file_filter            = translations/deepin-desktop-environment.deepin--dde-ab-recovery/<lang>.ts
-source_file            = translations/deepin-desktop-environment.deepin--dde-ab-recovery/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:deepin-authentication-face-policy]
+file_filter            = translations/deepin-desktop-environment.deepin-authentication-face-policy/<lang>.ts
+source_file            = translations/deepin-desktop-environment.deepin-authentication-face-policy/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin--dde-ab-recovery
+resource_name          = policy.ts
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:deepin--dde-control-center]
-file_filter            = translations/deepin-desktop-environment.deepin--dde-control-center/<lang>.ts
-source_file            = translations/deepin-desktop-environment.deepin--dde-control-center/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:deepin-authentication-fingerprint-policy]
+file_filter            = translations/deepin-desktop-environment.deepin-authentication-fingerprint-policy/<lang>.ts
+source_file            = translations/deepin-desktop-environment.deepin-authentication-fingerprint-policy/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin--dde-control-center
+resource_name          = policy.ts
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:deepin--dde-control-center-desktop]
-file_filter            = translations/deepin-desktop-environment.deepin--dde-control-center-desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.deepin--dde-control-center-desktop/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:deepin-authentication-iris-policy]
+file_filter            = translations/deepin-desktop-environment.deepin-authentication-iris-policy/<lang>.ts
+source_file            = translations/deepin-desktop-environment.deepin-authentication-iris-policy/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin--dde-control-center-desktop
+resource_name          = policy.ts
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:deepin--dde-control-center-keyboard_language]
-file_filter            = translations/deepin-desktop-environment.deepin--dde-control-center-keyboard_language/<lang>.ts
-source_file            = translations/deepin-desktop-environment.deepin--dde-control-center-keyboard_language/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:deepin-authentication-pam]
+file_filter            = translations/deepin-desktop-environment.deepin-authentication-pam/<lang>.po
+source_file            = translations/deepin-desktop-environment.deepin-authentication-pam/en.po
 source_lang            = en
-type                   = QT
+type                   = PO
 minimum_perc           = 0
-resource_name          = deepin--dde-control-center-keyboard_language
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:deepin--dde-control-center-reset-password-dialog]
-file_filter            = translations/deepin-desktop-environment.deepin--dde-control-center-reset-password-dialog/<lang>.ts
-source_file            = translations/deepin-desktop-environment.deepin--dde-control-center-reset-password-dialog/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin--dde-control-center-reset-password-dialog
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:deepin--dde-control-center_dialogs]
-file_filter            = translations/deepin-desktop-environment.deepin--dde-control-center_dialogs/<lang>.ts
-source_file            = translations/deepin-desktop-environment.deepin--dde-control-center_dialogs/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin--dde-control-center_dialogs
+resource_name          = deepin-authentication.pot
 replace_edited_strings = false
 keep_translations      = false
 
@@ -361,6 +951,46 @@ resource_name          = deepin-boot-kit
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-desktop-environment:r:deepin-immutable-eventd-user]
+file_filter            = translations/deepin-desktop-environment.deepin-immutable-eventd-user/<lang>.ts
+source_file            = translations/deepin-desktop-environment.deepin-immutable-eventd-user/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = plugin-immutable-err-notifier.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:deepin-passkey-dcc-passkey-plugin]
+file_filter            = translations/deepin-desktop-environment.deepin-passkey-dcc-passkey-plugin/<lang>.ts
+source_file            = translations/deepin-desktop-environment.deepin-passkey-dcc-passkey-plugin/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = passkey_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:deepin-passkey-dcc-passkey-plugin-policy]
+file_filter            = translations/deepin-desktop-environment.deepin-passkey-dcc-passkey-plugin-policy/<lang>.ts
+source_file            = translations/deepin-desktop-environment.deepin-passkey-dcc-passkey-plugin-policy/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = policy.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-desktop-environment:r:deepin-passkey-service]
+file_filter            = translations/deepin-desktop-environment.deepin-passkey-service/<lang>.po
+source_file            = translations/deepin-desktop-environment.deepin-passkey-service/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = deepin-passkey-service.pot
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-desktop-environment:r:deepin-upgrade-manager]
 file_filter            = translations/deepin-desktop-environment.deepin-upgrade-manager/<lang>.po
 source_file            = translations/deepin-desktop-environment.deepin-upgrade-manager/en.po
@@ -371,83 +1001,63 @@ resource_name          = deepin-upgrade-manager
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:fcitx]
-file_filter            = translations/deepin-desktop-environment.fcitx/<lang>.po
-source_file            = translations/deepin-desktop-environment.fcitx/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = fcitx
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:fcitx5-pot]
-file_filter            = translations/deepin-desktop-environment.fcitx5-pot/<lang>.po
-source_file            = translations/deepin-desktop-environment.fcitx5-pot/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = fcitx5-pot
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:klu--dde-ab-recovery]
-file_filter            = translations/deepin-desktop-environment.klu--dde-ab-recovery/<lang>.ts
-source_file            = translations/deepin-desktop-environment.klu--dde-ab-recovery/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:e31bc6050698ef334e3f68e2dbc3631c]
+file_filter            = translations/deepin-desktop-environment.e31bc6050698ef334e3f68e2dbc3631c/<lang>.ts
+source_file            = translations/deepin-desktop-environment.e31bc6050698ef334e3f68e2dbc3631c/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = klu--dde-ab-recovery
+resource_name          = panels..translations/org.deepin.ds.osd.displaymode.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:klu--dde-control-center]
-file_filter            = translations/deepin-desktop-environment.klu--dde-control-center/<lang>.ts
-source_file            = translations/deepin-desktop-environment.klu--dde-control-center/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:e407c9f566865e030f2e2ab1e8f5a937]
+file_filter            = translations/deepin-desktop-environment.e407c9f566865e030f2e2ab1e8f5a937/<lang>.ts
+source_file            = translations/deepin-desktop-environment.e407c9f566865e030f2e2ab1e8f5a937/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = klu--dde-control-center
+resource_name          = src..translations/dde-update_en.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:klu--dde-control-center-desktop]
-file_filter            = translations/deepin-desktop-environment.klu--dde-control-center-desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.klu--dde-control-center-desktop/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:eaf660405005f50cb6b5588f1328622d]
+file_filter            = translations/deepin-desktop-environment.eaf660405005f50cb6b5588f1328622d/<lang>.ts
+source_file            = translations/deepin-desktop-environment.eaf660405005f50cb6b5588f1328622d/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = klu--dde-control-center-desktop
+resource_name          = translations/deepin-data-transfer-desktop/desktop.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:klu--dde-control-center_dialogs]
-file_filter            = translations/deepin-desktop-environment.klu--dde-control-center_dialogs/<lang>.ts
-source_file            = translations/deepin-desktop-environment.klu--dde-control-center_dialogs/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:ecfd9d2397411fb030ecda872f33c554]
+file_filter            = translations/deepin-desktop-environment.ecfd9d2397411fb030ecda872f33c554/<lang>.ts
+source_file            = translations/deepin-desktop-environment.ecfd9d2397411fb030ecda872f33c554/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = klu--dde-control-center_dialogs
+resource_name          = translations/dde-calendar-service_en_US.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dcc-deepinid-plugin]
-file_filter            = translations/deepin-desktop-environment.m20--dcc-deepinid-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dcc-deepinid-plugin/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:f1e14652fcdd26a536c5973e13c18ccc]
+file_filter            = translations/deepin-desktop-environment.f1e14652fcdd26a536c5973e13c18ccc/<lang>.ts
+source_file            = translations/deepin-desktop-environment.f1e14652fcdd26a536c5973e13c18ccc/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m20--dcc-deepinid-plugin
+resource_name          = dcc-insider/translations/insider.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dcc-dock-plugin]
-file_filter            = translations/deepin-desktop-environment.m20--dcc-dock-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dcc-dock-plugin/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:fb94788bac9b26ec7737f6d1b5ace4fc]
+file_filter            = translations/deepin-desktop-environment.fb94788bac9b26ec7737f6d1b5ace4fc/<lang>.ts
+source_file            = translations/deepin-desktop-environment.fb94788bac9b26ec7737f6d1b5ace4fc/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m20--dcc-dock-plugin
+resource_name          = panels..translations/org.deepin.ds.dock.tray.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -457,157 +1067,7 @@ source_file            = translations/deepin-desktop-environment.m20--dcc-networ
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m20--dcc-network-plugin
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-ab-recovery]
-file_filter            = translations/deepin-desktop-environment.m20--dde-ab-recovery/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-ab-recovery/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-ab-recovery
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-clipboard]
-file_filter            = translations/deepin-desktop-environment.m20--dde-clipboard/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-clipboard/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-clipboard
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-control-center]
-file_filter            = translations/deepin-desktop-environment.m20--dde-control-center/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-control-center/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-control-center
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-control-center-desktop]
-file_filter            = translations/deepin-desktop-environment.m20--dde-control-center-desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-control-center-desktop/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-control-center-desktop
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-control-center-keyboard_language]
-file_filter            = translations/deepin-desktop-environment.m20--dde-control-center-keyboard_language/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-control-center-keyboard_language/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-control-center-keyboard_language
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-control-center-plugins-update]
-file_filter            = translations/deepin-desktop-environment.m20--dde-control-center-plugins-update/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-control-center-plugins-update/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-control-center-plugins-update
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-control-center-recovery]
-file_filter            = translations/deepin-desktop-environment.m20--dde-control-center-recovery/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-control-center-recovery/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-control-center-recovery
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-control-center-reset-password-dialog]
-file_filter            = translations/deepin-desktop-environment.m20--dde-control-center-reset-password-dialog/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-control-center-reset-password-dialog/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-control-center-reset-password-dialog
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-control-center_dialogs]
-file_filter            = translations/deepin-desktop-environment.m20--dde-control-center_dialogs/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-control-center_dialogs/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-control-center_dialogs
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-daemon-accounts-policyts]
-file_filter            = translations/deepin-desktop-environment.m20--dde-daemon-accounts-policyts/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-daemon-accounts-policyts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-daemon-accounts-policyts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-daemon-fprintd-policyts]
-file_filter            = translations/deepin-desktop-environment.m20--dde-daemon-fprintd-policyts/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-daemon-fprintd-policyts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-daemon-fprintd-policyts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-daemon-grub2-policyts]
-file_filter            = translations/deepin-desktop-environment.m20--dde-daemon-grub2-policyts/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-daemon-grub2-policyts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-daemon-grub2-policyts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-daemonpot]
-file_filter            = translations/deepin-desktop-environment.m20--dde-daemonpot/<lang>.po
-source_file            = translations/deepin-desktop-environment.m20--dde-daemonpot/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m20--dde-daemonpot
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-dock]
-file_filter            = translations/deepin-desktop-environment.m20--dde-dock/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-dock/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-dock
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-launcher]
-file_filter            = translations/deepin-desktop-environment.m20--dde-launcher/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-launcher/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-launcher
+resource_name          = dcc-network-plugin.ts (branch m20)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -617,167 +1077,7 @@ source_file            = translations/deepin-desktop-environment.m20--dde-networ
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m20--dde-network-core
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-network-utils]
-file_filter            = translations/deepin-desktop-environment.m20--dde-network-utils/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-network-utils/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-network-utils
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-polkit-agent]
-file_filter            = translations/deepin-desktop-environment.m20--dde-polkit-agent/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-polkit-agent/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-polkit-agent
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-session-shell]
-file_filter            = translations/deepin-desktop-environment.m20--dde-session-shell/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-session-shell/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-session-shell
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dde-session-ui]
-file_filter            = translations/deepin-desktop-environment.m20--dde-session-ui/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dde-session-ui/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dde-session-ui
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-ab-recovery]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-ab-recovery/<lang>.po
-source_file            = translations/deepin-desktop-environment.m20--deepin-ab-recovery/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m20--deepin-ab-recovery
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-authentication-face-policy]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-authentication-face-policy/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-authentication-face-policy/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-authentication-face-policy
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-authentication-fingerprint-policy]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-authentication-fingerprint-policy/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-authentication-fingerprint-policy/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-authentication-fingerprint-policy
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-authentication-iris-policy]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-authentication-iris-policy/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-authentication-iris-policy/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-authentication-iris-policy
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-authentication-pam]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-authentication-pam/<lang>.po
-source_file            = translations/deepin-desktop-environment.m20--deepin-authentication-pam/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m20--deepin-authentication-pam
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-fcitxconfigtool-plugin]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-fcitxconfigtool-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-fcitxconfigtool-plugin/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-fcitxconfigtool-plugin
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-pw-check-pam]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-pw-check-pam/<lang>.po
-source_file            = translations/deepin-desktop-environment.m20--deepin-pw-check-pam/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m20--deepin-pw-check-pam
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-pw-check-policyts]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-pw-check-policyts/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-pw-check-policyts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-pw-check-policyts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-recovery-gui]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-recovery-gui/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-recovery-gui/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-recovery-gui
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-recovery-tool]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-recovery-tool/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-recovery-tool/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-recovery-tool
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-recovery-tool-policy]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-recovery-tool-policy/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-recovery-tool-policy/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-recovery-tool-policy
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--deepin-toggle-desktop]
-file_filter            = translations/deepin-desktop-environment.m20--deepin-toggle-desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--deepin-toggle-desktop/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--deepin-toggle-desktop
+resource_name          = dde-network-core.ts (branch m20)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -787,17 +1087,7 @@ source_file            = translations/deepin-desktop-environment.m20--dock-netwo
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m20--dock-network-plugin
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--dpa-ext-gnomekeyring]
-file_filter            = translations/deepin-desktop-environment.m20--dpa-ext-gnomekeyring/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20--dpa-ext-gnomekeyring/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m20--dpa-ext-gnomekeyring
+resource_name          = dock-network-plugin.ts (branch m20)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -807,427 +1097,37 @@ source_file            = translations/deepin-desktop-environment.m20--dss-networ
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m20--dss-network-plugin
+resource_name          = dss-network-plugin.ts (branch m20)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--lastore-daemon]
-file_filter            = translations/deepin-desktop-environment.m20--lastore-daemon/<lang>.po
-source_file            = translations/deepin-desktop-environment.m20--lastore-daemon/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m20--lastore-daemon
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20--startddepot]
-file_filter            = translations/deepin-desktop-environment.m20--startddepot/<lang>.po
-source_file            = translations/deepin-desktop-environment.m20--startddepot/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m20--startddepot
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20-1060--dde-control-center-recovery]
-file_filter            = translations/deepin-desktop-environment.m20-1060--dde-control-center-recovery/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20-1060--dde-control-center-recovery/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:m20--network-service-plugin]
+file_filter            = translations/deepin-desktop-environment.m20--network-service-plugin/<lang>.ts
+source_file            = translations/deepin-desktop-environment.m20--network-service-plugin/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = dde-control-center-recovery.ts (branch m20-1060)
+resource_name          = network-service-plugin.ts (branch m20)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20-1060--deepin-recovery-gui]
-file_filter            = translations/deepin-desktop-environment.m20-1060--deepin-recovery-gui/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20-1060--deepin-recovery-gui/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:m20--uos-recovery-gui]
+file_filter            = translations/deepin-desktop-environment.m20--uos-recovery-gui/<lang>.ts
+source_file            = translations/deepin-desktop-environment.m20--uos-recovery-gui/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-recovery-gui.ts (branch m20-1060)
+resource_name          = uos-recovery-gui.ts (branch m20)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20-1060--deepin-recovery-live]
-file_filter            = translations/deepin-desktop-environment.m20-1060--deepin-recovery-live/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20-1060--deepin-recovery-live/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:m20--uos-recovery-policy]
+file_filter            = translations/deepin-desktop-environment.m20--uos-recovery-policy/<lang>.ts
+source_file            = translations/deepin-desktop-environment.m20--uos-recovery-policy/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-recovery-live.ts (branch m20-1060)
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20-1060--deepin-recovery-tool]
-file_filter            = translations/deepin-desktop-environment.m20-1060--deepin-recovery-tool/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20-1060--deepin-recovery-tool/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-recovery-tool.ts (branch m20-1060)
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m20-1060--deepin-recovery-tool-policy]
-file_filter            = translations/deepin-desktop-environment.m20-1060--deepin-recovery-tool-policy/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m20-1060--deepin-recovery-tool-policy/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = policy.ts (branch m20-1060)
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dcc-network-plugin]
-file_filter            = translations/deepin-desktop-environment.m23--dcc-network-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dcc-network-plugin/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dcc-network-plugin
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-appearance]
-file_filter            = translations/deepin-desktop-environment.m23--dde-appearance/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-appearance/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-appearance
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-application-manager]
-file_filter            = translations/deepin-desktop-environment.m23--dde-application-manager/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-application-manager/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-application-manager
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-control-center]
-file_filter            = translations/deepin-desktop-environment.m23--dde-control-center/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-control-center/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-control-center
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-control-center-desktop]
-file_filter            = translations/deepin-desktop-environment.m23--dde-control-center-desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-control-center-desktop/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-control-center-desktop
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-control-center-keyboard_language]
-file_filter            = translations/deepin-desktop-environment.m23--dde-control-center-keyboard_language/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-control-center-keyboard_language/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-control-center-keyboard_language
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-cooperation-config]
-file_filter            = translations/deepin-desktop-environment.m23--dde-cooperation-config/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-cooperation-config/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-cooperation-config
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-daemon-accounts-policyts]
-file_filter            = translations/deepin-desktop-environment.m23--dde-daemon-accounts-policyts/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-daemon-accounts-policyts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-daemon-accounts-policyts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-daemon-fprintd-policyts]
-file_filter            = translations/deepin-desktop-environment.m23--dde-daemon-fprintd-policyts/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-daemon-fprintd-policyts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-daemon-fprintd-policyts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-daemon-grub2-policyts]
-file_filter            = translations/deepin-desktop-environment.m23--dde-daemon-grub2-policyts/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-daemon-grub2-policyts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-daemon-grub2-policyts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-daemonpot]
-file_filter            = translations/deepin-desktop-environment.m23--dde-daemonpot/<lang>.po
-source_file            = translations/deepin-desktop-environment.m23--dde-daemonpot/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m23--dde-daemonpot
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-dock]
-file_filter            = translations/deepin-desktop-environment.m23--dde-dock/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-dock/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-dock
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-launcher]
-file_filter            = translations/deepin-desktop-environment.m23--dde-launcher/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-launcher/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-launcher
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-session-shell]
-file_filter            = translations/deepin-desktop-environment.m23--dde-session-shell/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-session-shell/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-session-shell
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dde-session-ui]
-file_filter            = translations/deepin-desktop-environment.m23--dde-session-ui/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dde-session-ui/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dde-session-ui
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--deepin-boot-kit]
-file_filter            = translations/deepin-desktop-environment.m23--deepin-boot-kit/<lang>.po
-source_file            = translations/deepin-desktop-environment.m23--deepin-boot-kit/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m23--deepin-boot-kit
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--deepin-fcitx5configtool-plugin]
-file_filter            = translations/deepin-desktop-environment.m23--deepin-fcitx5configtool-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--deepin-fcitx5configtool-plugin/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--deepin-fcitx5configtool-plugin
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--deepin-upgrade-manager]
-file_filter            = translations/deepin-desktop-environment.m23--deepin-upgrade-manager/<lang>.po
-source_file            = translations/deepin-desktop-environment.m23--deepin-upgrade-manager/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = m23--deepin-upgrade-manager
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dock-hotspot-plugin]
-file_filter            = translations/deepin-desktop-environment.m23--dock-hotspot-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dock-hotspot-plugin/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = dock-hotspot-plugin_en_US.ts (branch m23)
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dock-network-plugin]
-file_filter            = translations/deepin-desktop-environment.m23--dock-network-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dock-network-plugin/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dock-network-plugin
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:m23--dss-network-plugin]
-file_filter            = translations/deepin-desktop-environment.m23--dss-network-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.m23--dss-network-plugin/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = m23--dss-network-plugin
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-ab-recovery]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-ab-recovery/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--dde-ab-recovery/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--dde-ab-recovery
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-control-center]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-control-center/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--dde-control-center/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--dde-control-center
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-control-center-desktop]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-control-center-desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--dde-control-center-desktop/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--dde-control-center-desktop
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-control-center-keyboard_language]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-control-center-keyboard_language/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--dde-control-center-keyboard_language/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--dde-control-center-keyboard_language
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-control-center-reset-password-dialog]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-control-center-reset-password-dialog/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--dde-control-center-reset-password-dialog/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--dde-control-center-reset-password-dialog
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-control-center_dialogs]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-control-center_dialogs/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--dde-control-center_dialogs/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--dde-control-center_dialogs
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-daemonpot]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-daemonpot/<lang>.po
-source_file            = translations/deepin-desktop-environment.maintain--dde-daemonpot/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = maintain--dde-daemonpot
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-dock]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-dock/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--dde-dock/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--dde-dock
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--dde-session-shell]
-file_filter            = translations/deepin-desktop-environment.maintain--dde-session-shell/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--dde-session-shell/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--dde-session-shell
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--deepin-ab-recovery]
-file_filter            = translations/deepin-desktop-environment.maintain--deepin-ab-recovery/<lang>.po
-source_file            = translations/deepin-desktop-environment.maintain--deepin-ab-recovery/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = maintain--deepin-ab-recovery
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--deepin-authentication-pam]
-file_filter            = translations/deepin-desktop-environment.maintain--deepin-authentication-pam/<lang>.po
-source_file            = translations/deepin-desktop-environment.maintain--deepin-authentication-pam/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = maintain--deepin-authentication-pam
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--deepin-authentication-policyts]
-file_filter            = translations/deepin-desktop-environment.maintain--deepin-authentication-policyts/<lang>.ts
-source_file            = translations/deepin-desktop-environment.maintain--deepin-authentication-policyts/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = maintain--deepin-authentication-policyts
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:maintain--lastore-daemon]
-file_filter            = translations/deepin-desktop-environment.maintain--lastore-daemon/<lang>.po
-source_file            = translations/deepin-desktop-environment.maintain--lastore-daemon/en.po
-source_lang            = en
-type                   = PO
-minimum_perc           = 0
-resource_name          = maintain--lastore-daemon
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:master--dcc-network-plugin]
-file_filter            = translations/deepin-desktop-environment.master--dcc-network-plugin/<lang>.ts
-source_file            = translations/deepin-desktop-environment.master--dcc-network-plugin/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = dcc-network-plugin_en_US.ts (branch master)
+resource_name          = policy.ts (branch m20)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1261,43 +1161,23 @@ resource_name          = dss-network-plugin_en_US.ts (branch master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:server--dde-ab-recovery]
-file_filter            = translations/deepin-desktop-environment.server--dde-ab-recovery/<lang>.ts
-source_file            = translations/deepin-desktop-environment.server--dde-ab-recovery/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:uos-recovery-gui]
+file_filter            = translations/deepin-desktop-environment.uos-recovery-gui/<lang>.ts
+source_file            = translations/deepin-desktop-environment.uos-recovery-gui/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = server--dde-ab-recovery
+resource_name          = uos-recovery-gui.ts
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-desktop-environment:r:server--dde-control-center]
-file_filter            = translations/deepin-desktop-environment.server--dde-control-center/<lang>.ts
-source_file            = translations/deepin-desktop-environment.server--dde-control-center/en.ts
+[o:linuxdeepin:p:deepin-desktop-environment:r:uos-recovery-policy]
+file_filter            = translations/deepin-desktop-environment.uos-recovery-policy/<lang>.ts
+source_file            = translations/deepin-desktop-environment.uos-recovery-policy/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = server--dde-control-center
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:server--dde-control-center-desktop]
-file_filter            = translations/deepin-desktop-environment.server--dde-control-center-desktop/<lang>.ts
-source_file            = translations/deepin-desktop-environment.server--dde-control-center-desktop/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = server--dde-control-center-desktop
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-desktop-environment:r:server--dde-control-center_dialogs]
-file_filter            = translations/deepin-desktop-environment.server--dde-control-center_dialogs/<lang>.ts
-source_file            = translations/deepin-desktop-environment.server--dde-control-center_dialogs/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = server--dde-control-center_dialogs
+resource_name          = policy.ts
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1308,6 +1188,36 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = dde-device-formatter
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-device-manager:r:a9b459cc7c27940c9f2ee32522d9694b]
+file_filter            = translations/deepin-device-manager.a9b459cc7c27940c9f2ee32522d9694b/<lang>.ts
+source_file            = translations/deepin-device-manager.a9b459cc7c27940c9f2ee32522d9694b/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-devicemanager..desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-device-manager:r:b81d55382abc8418ae7409d30db2ed4a]
+file_filter            = translations/deepin-device-manager.b81d55382abc8418ae7409d30db2ed4a/<lang>.ts
+source_file            = translations/deepin-device-manager.b81d55382abc8418ae7409d30db2ed4a/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-devicemanager..policy/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-device-manager:r:b97583e592a1a4cda05b276b6f193e45]
+file_filter            = translations/deepin-device-manager.b97583e592a1a4cda05b276b6f193e45/<lang>.ts
+source_file            = translations/deepin-device-manager.b97583e592a1a4cda05b276b6f193e45/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-devicemanager/translations/deepin-devicemanager.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1391,6 +1301,26 @@ resource_name          = deepin-disk-utility-policy-ts
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-document-viewer:r:0bf886dcd46d915b03818c9c195b2dcb]
+file_filter            = translations/deepin-document-viewer.0bf886dcd46d915b03818c9c195b2dcb/<lang>.ts
+source_file            = translations/deepin-document-viewer.0bf886dcd46d915b03818c9c195b2dcb/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-reader.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-document-viewer:r:28bcc56abfadb0b92eceed51dba3e6b7]
+file_filter            = translations/deepin-document-viewer.28bcc56abfadb0b92eceed51dba3e6b7/<lang>.ts
+source_file            = translations/deepin-document-viewer.28bcc56abfadb0b92eceed51dba3e6b7/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-document-viewer:r:deepin-document-viewer]
 file_filter            = translations/deepin-document-viewer.deepin-document-viewer/<lang>.ts
 source_file            = translations/deepin-document-viewer.deepin-document-viewer/en.ts
@@ -1411,6 +1341,26 @@ resource_name          = deepin-document-viewer-desktop-ts
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-downloader:r:2143a2ea1fc5bf1c0a0cf03bf62d4d79]
+file_filter            = translations/deepin-downloader.2143a2ea1fc5bf1c0a0cf03bf62d4d79/<lang>.ts
+source_file            = translations/deepin-downloader.2143a2ea1fc5bf1c0a0cf03bf62d4d79/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/downloader.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-downloader:r:6d3e4e6ed0fe8cc0038a27da5c5e0199]
+file_filter            = translations/deepin-downloader.6d3e4e6ed0fe8cc0038a27da5c5e0199/<lang>.ts
+source_file            = translations/deepin-downloader.6d3e4e6ed0fe8cc0038a27da5c5e0199/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-downloader:r:downloader]
 file_filter            = translations/deepin-downloader.downloader/<lang>.ts
 source_file            = translations/deepin-downloader.downloader/en_US.ts
@@ -1428,6 +1378,26 @@ source_lang            = en_US
 type                   = QT
 minimum_perc           = 0
 resource_name          = downloader-desktop-ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-draw:r:0bcabab53f6e593986183f94a82e69f3]
+file_filter            = translations/deepin-draw.0bcabab53f6e593986183f94a82e69f3/<lang>.ts
+source_file            = translations/deepin-draw.0bcabab53f6e593986183f94a82e69f3/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-draw.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-draw:r:273c354ffb5006cae03505bbe1088cb0]
+file_filter            = translations/deepin-draw.273c354ffb5006cae03505bbe1088cb0/<lang>.ts
+source_file            = translations/deepin-draw.273c354ffb5006cae03505bbe1088cb0/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1501,6 +1471,46 @@ resource_name          = m23--deepin-draw-desktop
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-editor:r:001e990346e6744130b689aaa0183033]
+file_filter            = translations/deepin-editor.001e990346e6744130b689aaa0183033/<lang>.ts
+source_file            = translations/deepin-editor.001e990346e6744130b689aaa0183033/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-editor.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-editor:r:74b610614fbfb3df259b3dc97b989c00]
+file_filter            = translations/deepin-editor.74b610614fbfb3df259b3dc97b989c00/<lang>.ts
+source_file            = translations/deepin-editor.74b610614fbfb3df259b3dc97b989c00/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-editor:r:deepin-editor]
+file_filter            = translations/deepin-editor.deepin-editor/<lang>.ts
+source_file            = translations/deepin-editor.deepin-editor/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-editor.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-editor:r:deepin-editor-desktop-ts]
+file_filter            = translations/deepin-editor.deepin-editor-desktop-ts/<lang>.ts
+source_file            = translations/deepin-editor.deepin-editor-desktop-ts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-editor:r:m20--deepin-editor]
 file_filter            = translations/deepin-editor.m20--deepin-editor/<lang>.ts
 source_file            = translations/deepin-editor.m20--deepin-editor/en.ts
@@ -1538,6 +1548,16 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = m23--deepin-editor-desktop-ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:0a6fa53d131bb4b638857fe8ae0c00fc]
+file_filter            = translations/deepin-file-manager.0a6fa53d131bb4b638857fe8ae0c00fc/<lang>.ts
+source_file            = translations/deepin-file-manager.0a6fa53d131bb4b638857fe8ae0c00fc/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-file-manager.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1611,6 +1631,166 @@ resource_name          = 1060--deepin-screensaver
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-file-manager:r:6949a27081263c15b2ac671fdb7009d2]
+file_filter            = translations/deepin-file-manager.6949a27081263c15b2ac671fdb7009d2/<lang>.ts
+source_file            = translations/deepin-file-manager.6949a27081263c15b2ac671fdb7009d2/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-file-manager-desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:8cc45db32d00e6704e4125f9402e5345]
+file_filter            = translations/deepin-file-manager.8cc45db32d00e6704e4125f9402e5345/<lang>.ts
+source_file            = translations/deepin-file-manager.8cc45db32d00e6704e4125f9402e5345/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-computer-desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:a3893caf009b82e01dc02f9eadf14859]
+file_filter            = translations/deepin-file-manager.a3893caf009b82e01dc02f9eadf14859/<lang>.ts
+source_file            = translations/deepin-file-manager.a3893caf009b82e01dc02f9eadf14859/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-trash-desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:dde-computer-desktop]
+file_filter            = translations/deepin-file-manager.dde-computer-desktop/<lang>.ts
+source_file            = translations/deepin-file-manager.dde-computer-desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:dde-cooperation-desktop]
+file_filter            = translations/deepin-file-manager.dde-cooperation-desktop/<lang>.ts
+source_file            = translations/deepin-file-manager.dde-cooperation-desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:dde-file-manager]
+file_filter            = translations/deepin-file-manager.dde-file-manager/<lang>.ts
+source_file            = translations/deepin-file-manager.dde-file-manager/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = dde-file-manager.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:dde-file-manager-desktop]
+file_filter            = translations/deepin-file-manager.dde-file-manager-desktop/<lang>.ts
+source_file            = translations/deepin-file-manager.dde-file-manager-desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:dde-home-desktop]
+file_filter            = translations/deepin-file-manager.dde-home-desktop/<lang>.ts
+source_file            = translations/deepin-file-manager.dde-home-desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:dde-trash-desktop]
+file_filter            = translations/deepin-file-manager.dde-trash-desktop/<lang>.ts
+source_file            = translations/deepin-file-manager.dde-trash-desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:deepin-data-transfer-desktop]
+file_filter            = translations/deepin-file-manager.deepin-data-transfer-desktop/<lang>.ts
+source_file            = translations/deepin-file-manager.deepin-data-transfer-desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:extensions--extensions-cooperation-transfer]
+file_filter            = translations/deepin-file-manager.extensions--extensions-cooperation-transfer/<lang>.ts
+source_file            = translations/deepin-file-manager.extensions--extensions-cooperation-transfer/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = cooperation-transfer.ts (branch extensions)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:extensions--extensions-disk-encrypt]
+file_filter            = translations/deepin-file-manager.extensions--extensions-disk-encrypt/<lang>.ts
+source_file            = translations/deepin-file-manager.extensions--extensions-disk-encrypt/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = disk-encrypt.ts (branch extensions)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:extensions-cooperation-transfer]
+file_filter            = translations/deepin-file-manager.extensions-cooperation-transfer/<lang>.ts
+source_file            = translations/deepin-file-manager.extensions-cooperation-transfer/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = cooperation-transfer.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:extensions-disk-encrypt]
+file_filter            = translations/deepin-file-manager.extensions-disk-encrypt/<lang>.ts
+source_file            = translations/deepin-file-manager.extensions-disk-encrypt/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = disk-encrypt.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:external--external-dde-control-center]
+file_filter            = translations/deepin-file-manager.external--external-dde-control-center/<lang>.ts
+source_file            = translations/deepin-file-manager.external--external-dde-control-center/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = dcc-wallpapersetting-plugin.ts (branch external)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:f6d8d4909591ee337b1327cb967dcd75]
+file_filter            = translations/deepin-file-manager.f6d8d4909591ee337b1327cb967dcd75/<lang>.ts
+source_file            = translations/deepin-file-manager.f6d8d4909591ee337b1327cb967dcd75/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/dde-home-desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-file-manager:r:hw--dde-computer-desktop]
 file_filter            = translations/deepin-file-manager.hw--dde-computer-desktop/<lang>.ts
 source_file            = translations/deepin-file-manager.hw--dde-computer-desktop/en.ts
@@ -1678,6 +1858,26 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = hw--dde-trash-desktop
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:shred-menu]
+file_filter            = translations/deepin-file-manager.shred-menu/<lang>.ts
+source_file            = translations/deepin-file-manager.shred-menu/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = shred-menu.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-file-manager:r:shred-setting]
+file_filter            = translations/deepin-file-manager.shred-setting/<lang>.ts
+source_file            = translations/deepin-file-manager.shred-setting/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = shred-setting.ts
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1771,6 +1971,26 @@ resource_name          = v5--dde-trash-desktop
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-font-manager:r:1326ce28ed0b1cf767f7f9de886d55e6]
+file_filter            = translations/deepin-font-manager.1326ce28ed0b1cf767f7f9de886d55e6/<lang>.ts
+source_file            = translations/deepin-font-manager.1326ce28ed0b1cf767f7f9de886d55e6/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-font-manager:r:94bf9ba929957c5174ab04c296209cf2]
+file_filter            = translations/deepin-font-manager.94bf9ba929957c5174ab04c296209cf2/<lang>.ts
+source_file            = translations/deepin-font-manager.94bf9ba929957c5174ab04c296209cf2/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-font-manager.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-font-manager:r:deepin-font-manager]
 file_filter            = translations/deepin-font-manager.deepin-font-manager/<lang>.ts
 source_file            = translations/deepin-font-manager.deepin-font-manager/en.ts
@@ -1791,33 +2011,73 @@ resource_name          = deepin-font-manager-desktop
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-home:r:deepin-home-daemon-ts]
-file_filter            = translations/deepin-home.deepin-home-daemon-ts/<lang>.ts
-source_file            = translations/deepin-home.deepin-home-daemon-ts/en_US.ts
+[o:linuxdeepin:p:deepin-gomoku:r:deepin-gomoku]
+file_filter            = translations/deepin-gomoku.deepin-gomoku/<lang>.ts
+source_file            = translations/deepin-gomoku.deepin-gomoku/en_US.ts
 source_lang            = en_US
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-home-daemon-ts
+resource_name          = deepin-gomoku
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-home:r:deepin-home-desktop]
-file_filter            = translations/deepin-home.deepin-home-desktop/<lang>.ts
-source_file            = translations/deepin-home.deepin-home-desktop/en_US.ts
+[o:linuxdeepin:p:deepin-gomoku:r:desktop]
+file_filter            = translations/deepin-gomoku.desktop/<lang>.ts
+source_file            = translations/deepin-gomoku.desktop/en_US.ts
 source_lang            = en_US
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-home-desktop
+resource_name          = desktop
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-home:r:deepin-home-ts]
-file_filter            = translations/deepin-home.deepin-home-ts/<lang>.ts
-source_file            = translations/deepin-home.deepin-home-ts/en_US.ts
+[o:linuxdeepin:p:deepin-home:r:bad354a0c370deff052c13b687289331]
+file_filter            = translations/deepin-home.bad354a0c370deff052c13b687289331/<lang>.ts
+source_file            = translations/deepin-home.bad354a0c370deff052c13b687289331/en_US.ts
 source_lang            = en_US
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-home-ts
+resource_name          = translations/deepin-home.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-home:r:bfb4a2f8f5188eae1798c974f7b7c89d]
+file_filter            = translations/deepin-home.bfb4a2f8f5188eae1798c974f7b7c89d/<lang>.ts
+source_file            = translations/deepin-home.bfb4a2f8f5188eae1798c974f7b7c89d/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-home-daemon.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-home:r:f8e1e1000513d971ebfa936ed38366dc]
+file_filter            = translations/deepin-home.f8e1e1000513d971ebfa936ed38366dc/<lang>.ts
+source_file            = translations/deepin-home.f8e1e1000513d971ebfa936ed38366dc/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-home-desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-image-viewer:r:087b4c39aecd83c32a62f95b59343cf1]
+file_filter            = translations/deepin-image-viewer.087b4c39aecd83c32a62f95b59343cf1/<lang>.ts
+source_file            = translations/deepin-image-viewer.087b4c39aecd83c32a62f95b59343cf1/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-image-viewer:r:6e2055f447de32f8704811905980f953]
+file_filter            = translations/deepin-image-viewer.6e2055f447de32f8704811905980f953/<lang>.ts
+source_file            = translations/deepin-image-viewer.6e2055f447de32f8704811905980f953/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src/translations/deepin-image-viewer.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1848,6 +2108,16 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = libimage-viewer
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-image-viewer:r:libimage-viewer-context-menu]
+file_filter            = translations/deepin-image-viewer.libimage-viewer-context-menu/<lang>.ts
+source_file            = translations/deepin-image-viewer.libimage-viewer-context-menu/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-print-pictures.ts
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1891,6 +2161,16 @@ resource_name          = deepin-installer-m23
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-installer-reborn:r:deepin-installer-m25]
+file_filter            = translations/deepin-installer-reborn.deepin-installer-m25/<lang>.ts
+source_file            = translations/deepin-installer-reborn.deepin-installer-m25/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-installer-m25
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-installer-reborn:r:deepin-installer-timezones]
 file_filter            = translations/deepin-installer-reborn.deepin-installer-timezones/<lang>.po
 source_file            = translations/deepin-installer-reborn.deepin-installer-timezones/en.po
@@ -1918,6 +2198,76 @@ source_lang            = en
 type                   = PO
 minimum_perc           = 0
 resource_name          = klu0102--deepin-installer-timezones
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-installer-reborn:r:m25--deepin-installer-m25]
+file_filter            = translations/deepin-installer-reborn.m25--deepin-installer-m25/<lang>.ts
+source_file            = translations/deepin-installer-reborn.m25--deepin-installer-m25/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-installer-en_US.ts (branch m25)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-lianliankan:r:deepin-lianliankan]
+file_filter            = translations/deepin-lianliankan.deepin-lianliankan/<lang>.ts
+source_file            = translations/deepin-lianliankan.deepin-lianliankan/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-lianliankan
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-lianliankan:r:desktop]
+file_filter            = translations/deepin-lianliankan.desktop/<lang>.ts
+source_file            = translations/deepin-lianliankan.desktop/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-log-viewer:r:457b4f076d620c0fdefe701240bbf300]
+file_filter            = translations/deepin-log-viewer.457b4f076d620c0fdefe701240bbf300/<lang>.ts
+source_file            = translations/deepin-log-viewer.457b4f076d620c0fdefe701240bbf300/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations..truncate/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-log-viewer:r:663029c52d63243979cc56e2f1475e4b]
+file_filter            = translations/deepin-log-viewer.663029c52d63243979cc56e2f1475e4b/<lang>.ts
+source_file            = translations/deepin-log-viewer.663029c52d63243979cc56e2f1475e4b/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-log-viewer.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-log-viewer:r:761d47f81d77cedc9badfd88f25e862f]
+file_filter            = translations/deepin-log-viewer.761d47f81d77cedc9badfd88f25e862f/<lang>.ts
+source_file            = translations/deepin-log-viewer.761d47f81d77cedc9badfd88f25e862f/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations..auth/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-log-viewer:r:a9950cf52776d8e3520671bc0957ef83]
+file_filter            = translations/deepin-log-viewer.a9950cf52776d8e3520671bc0957ef83/<lang>.ts
+source_file            = translations/deepin-log-viewer.a9950cf52776d8e3520671bc0957ef83/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -1991,6 +2341,46 @@ resource_name          = policy.ts (branch m23)
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-mail:r:deepin-mail-conf-multi-ts]
+file_filter            = translations/deepin-mail.deepin-mail-conf-multi-ts/<lang>.ts
+source_file            = translations/deepin-mail.deepin-mail-conf-multi-ts/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = conf.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-mail:r:deepin-mail-conf-single-ts]
+file_filter            = translations/deepin-mail.deepin-mail-conf-single-ts/<lang>.ts
+source_file            = translations/deepin-mail.deepin-mail-conf-single-ts/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = conf.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-mail:r:deepin-mail-desktop-ts]
+file_filter            = translations/deepin-mail.deepin-mail-desktop-ts/<lang>.ts
+source_file            = translations/deepin-mail.deepin-mail-desktop-ts/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-mail:r:deepin-mail-v2-ts]
+file_filter            = translations/deepin-mail.deepin-mail-v2-ts/<lang>.ts
+source_file            = translations/deepin-mail.deepin-mail-v2-ts/en_US.ts
+source_lang            = en_US
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-mail_en_US.ts
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-mail:r:master--deepin-mail-conf-multi-ts]
 file_filter            = translations/deepin-mail.master--deepin-mail-conf-multi-ts/<lang>.ts
 source_file            = translations/deepin-mail.master--deepin-mail-conf-multi-ts/en_US.ts
@@ -2028,6 +2418,26 @@ source_lang            = en_US
 type                   = QT
 minimum_perc           = 0
 resource_name          = master--deepin-mail-v2-ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-manual:r:09f7ea62d8e01962aab6c56b60958799]
+file_filter            = translations/deepin-manual.09f7ea62d8e01962aab6c56b60958799/<lang>.ts
+source_file            = translations/deepin-manual.09f7ea62d8e01962aab6c56b60958799/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-manual:r:79f4e30c16a2795d25d58f631c338ff5]
+file_filter            = translations/deepin-manual.79f4e30c16a2795d25d58f631c338ff5/<lang>.ts
+source_file            = translations/deepin-manual.79f4e30c16a2795d25d58f631c338ff5/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-manual.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -2091,23 +2501,23 @@ resource_name          = m23--deepin-movie-desktop
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-music:r:deepin-music]
-file_filter            = translations/deepin-music.deepin-music/<lang>.ts
-source_file            = translations/deepin-music.deepin-music/en.ts
+[o:linuxdeepin:p:deepin-music:r:c7f9ec341a58d5edb248c4232bd0b49b]
+file_filter            = translations/deepin-music.c7f9ec341a58d5edb248c4232bd0b49b/<lang>.ts
+source_file            = translations/deepin-music.c7f9ec341a58d5edb248c4232bd0b49b/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-music
+resource_name          = translations/desktop/desktop.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-music:r:deepin-music-desktop-ts]
-file_filter            = translations/deepin-music.deepin-music-desktop-ts/<lang>.ts
-source_file            = translations/deepin-music.deepin-music-desktop-ts/en.ts
+[o:linuxdeepin:p:deepin-music:r:eb7977c74e7ed6dbb461f58b48c8cbc9]
+file_filter            = translations/deepin-music.eb7977c74e7ed6dbb461f58b48c8cbc9/<lang>.ts
+source_file            = translations/deepin-music.eb7977c74e7ed6dbb461f58b48c8cbc9/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-music-desktop.ts
+resource_name          = translations/deepin-music_en_US.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -2121,13 +2531,13 @@ resource_name          = m23--deepin-music
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-music:r:m23--deepin-music-desktop-ts]
-file_filter            = translations/deepin-music.m23--deepin-music-desktop-ts/<lang>.ts
-source_file            = translations/deepin-music.m23--deepin-music-desktop-ts/en.ts
+[o:linuxdeepin:p:deepin-ocr:r:227f5938c23eff2cda2293e1151f37b5]
+file_filter            = translations/deepin-ocr.227f5938c23eff2cda2293e1151f37b5/<lang>.ts
+source_file            = translations/deepin-ocr.227f5938c23eff2cda2293e1151f37b5/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m23--deepin-music-desktop-ts
+resource_name          = translations/deepin-ocr.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -2138,6 +2548,36 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = deepin-ocr
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-package-manager:r:0b764220a9ec9f86d84cee20d98d7c77]
+file_filter            = translations/deepin-package-manager.0b764220a9ec9f86d84cee20d98d7c77/<lang>.ts
+source_file            = translations/deepin-package-manager.0b764220a9ec9f86d84cee20d98d7c77/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/policy/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-package-manager:r:0d1b92d4ca16f0e7fdab1477e78730b3]
+file_filter            = translations/deepin-package-manager.0d1b92d4ca16f0e7fdab1477e78730b3/<lang>.ts
+source_file            = translations/deepin-package-manager.0d1b92d4ca16f0e7fdab1477e78730b3/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-package-manager:r:8a5bdcc1f4239614939a6c85f0eaa675]
+file_filter            = translations/deepin-package-manager.8a5bdcc1f4239614939a6c85f0eaa675/<lang>.ts
+source_file            = translations/deepin-package-manager.8a5bdcc1f4239614939a6c85f0eaa675/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-deb-installer.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -2198,6 +2638,36 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = dde-printer-helper
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-print-manager:r:dde-printer-monitor]
+file_filter            = translations/deepin-print-manager.dde-printer-monitor/<lang>.ts
+source_file            = translations/deepin-print-manager.dde-printer-monitor/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = dde-printer-monitor.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-screen-recorder:r:071c7f41cf0a6292853207308b8a6646]
+file_filter            = translations/deepin-screen-recorder.071c7f41cf0a6292853207308b8a6646/<lang>.ts
+source_file            = translations/deepin-screen-recorder.071c7f41cf0a6292853207308b8a6646/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-screen-recorder:r:351ce20b8e483a8209c69036d53aacd4]
+file_filter            = translations/deepin-screen-recorder.351ce20b8e483a8209c69036d53aacd4/<lang>.ts
+source_file            = translations/deepin-screen-recorder.351ce20b8e483a8209c69036d53aacd4/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-screen-recorder.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -2311,6 +2781,16 @@ resource_name          = deepin-home-appstore-daemon
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-store-5:r:deepin-home-appstore-server-backend]
+file_filter            = translations/deepin-store-5.deepin-home-appstore-server-backend/<lang>.xlsx
+source_file            = translations/deepin-store-5.deepin-home-appstore-server-backend/en.xlsx
+source_lang            = en
+type                   = XLSX
+minimum_perc           = 0
+resource_name          = deepin-app-store-backend.xlsx
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-store-5:r:kboxapplauncher]
 file_filter            = translations/deepin-store-5.kboxapplauncher/<lang>.ts
 source_file            = translations/deepin-store-5.kboxapplauncher/en.ts
@@ -2351,6 +2831,66 @@ resource_name          = web
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-system-monitor:r:097ea63757067fc40b6fe67df784ef2d]
+file_filter            = translations/deepin-system-monitor.097ea63757067fc40b6fe67df784ef2d/<lang>.ts
+source_file            = translations/deepin-system-monitor.097ea63757067fc40b6fe67df784ef2d/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-system-monitor-main..policy/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-system-monitor:r:3e05ffd686211ff282f2f59f2ff101c1]
+file_filter            = translations/deepin-system-monitor.3e05ffd686211ff282f2f59f2ff101c1/<lang>.ts
+source_file            = translations/deepin-system-monitor.3e05ffd686211ff282f2f59f2ff101c1/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-system-monitor-main/translations/deepin-system-monitor.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-system-monitor:r:881475261c63950fc4fec7be0f8f853a]
+file_filter            = translations/deepin-system-monitor.881475261c63950fc4fec7be0f8f853a/<lang>.ts
+source_file            = translations/deepin-system-monitor.881475261c63950fc4fec7be0f8f853a/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-system-monitor-main..desktop/desktop.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-system-monitor:r:8b159d7ca706e84aa0e65076ff7a09d3]
+file_filter            = translations/deepin-system-monitor.8b159d7ca706e84aa0e65076ff7a09d3/<lang>.ts
+source_file            = translations/deepin-system-monitor.8b159d7ca706e84aa0e65076ff7a09d3/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-system-monitor-system-server..policy/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-system-monitor:r:a6842e47d5c693fbe72756bbcfa26508]
+file_filter            = translations/deepin-system-monitor.a6842e47d5c693fbe72756bbcfa26508/<lang>.ts
+source_file            = translations/deepin-system-monitor.a6842e47d5c693fbe72756bbcfa26508/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-system-monitor-plugin/translations/deepin-system-monitor-plugin_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-system-monitor:r:db0e6878a87f58b753ac22b543c41719]
+file_filter            = translations/deepin-system-monitor.db0e6878a87f58b753ac22b543c41719/<lang>.ts
+source_file            = translations/deepin-system-monitor.db0e6878a87f58b753ac22b543c41719/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-system-monitor-plugin-popup/translations/deepin-system-monitor-plugin-popup_en.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-system-monitor:r:deepin-system-monitor]
 file_filter            = translations/deepin-system-monitor.deepin-system-monitor/<lang>.ts
 source_file            = translations/deepin-system-monitor.deepin-system-monitor/en.ts
@@ -2371,6 +2911,16 @@ resource_name          = deepin-system-monitor-daemon
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:deepin-system-monitor:r:deepin-system-monitor-daemon-policy]
+file_filter            = translations/deepin-system-monitor.deepin-system-monitor-daemon-policy/<lang>.ts
+source_file            = translations/deepin-system-monitor.deepin-system-monitor-daemon-policy/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = policy.ts
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:deepin-system-monitor:r:deepin-system-monitor-desktop]
 file_filter            = translations/deepin-system-monitor.deepin-system-monitor-desktop/<lang>.ts
 source_file            = translations/deepin-system-monitor.deepin-system-monitor-desktop/en.ts
@@ -2378,16 +2928,6 @@ source_lang            = en
 type                   = QT
 minimum_perc           = 0
 resource_name          = deepin-system-monitor-desktop
-replace_edited_strings = false
-keep_translations      = false
-
-[o:linuxdeepin:p:deepin-system-monitor:r:deepin-system-monitor-plugin]
-file_filter            = translations/deepin-system-monitor.deepin-system-monitor-plugin/<lang>.ts
-source_file            = translations/deepin-system-monitor.deepin-system-monitor-plugin/en.ts
-source_lang            = en
-type                   = QT
-minimum_perc           = 0
-resource_name          = deepin-system-monitor-plugin
 replace_edited_strings = false
 keep_translations      = false
 
@@ -2401,33 +2941,63 @@ resource_name          = deepin-system-monitor-policy
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-terminal:r:deepin-terminal]
-file_filter            = translations/deepin-terminal.deepin-terminal/<lang>.ts
-source_file            = translations/deepin-terminal.deepin-terminal/en.ts
+[o:linuxdeepin:p:deepin-system-monitor:r:deepin-system-monitor-system-server-policy]
+file_filter            = translations/deepin-system-monitor.deepin-system-monitor-system-server-policy/<lang>.ts
+source_file            = translations/deepin-system-monitor.deepin-system-monitor-system-server-policy/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-terminal
+resource_name          = policy.ts
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-terminal:r:deepin-terminal-desktop]
-file_filter            = translations/deepin-terminal.deepin-terminal-desktop/<lang>.ts
-source_file            = translations/deepin-terminal.deepin-terminal-desktop/en.ts
+[o:linuxdeepin:p:deepin-terminal:r:517babe00a8d9b6d16a2deb25d58638d]
+file_filter            = translations/deepin-terminal.517babe00a8d9b6d16a2deb25d58638d/<lang>.ts
+source_file            = translations/deepin-terminal.517babe00a8d9b6d16a2deb25d58638d/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = deepin-terminal-desktop
+resource_name          = translations/desktop/desktop.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-terminal:r:terminalwidget]
-file_filter            = translations/deepin-terminal.terminalwidget/<lang>.ts
-source_file            = translations/deepin-terminal.terminalwidget/en.ts
+[o:linuxdeepin:p:deepin-terminal:r:57068c267b830fc1ff04b09b20247e67]
+file_filter            = translations/deepin-terminal.57068c267b830fc1ff04b09b20247e67/<lang>.ts
+source_file            = translations/deepin-terminal.57068c267b830fc1ff04b09b20247e67/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = terminalwidget
+resource_name          = 3rdparty..translations/terminalwidget.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-terminal:r:b8563660b7d2a3a06a28f20301e7ca71]
+file_filter            = translations/deepin-terminal.b8563660b7d2a3a06a28f20301e7ca71/<lang>.ts
+source_file            = translations/deepin-terminal.b8563660b7d2a3a06a28f20301e7ca71/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-terminal.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-tool-kit:r:656c086e604038efa2bb99f59767da6f]
+file_filter            = translations/deepin-tool-kit.656c086e604038efa2bb99f59767da6f/<lang>.ts
+source_file            = translations/deepin-tool-kit.656c086e604038efa2bb99f59767da6f/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src/translations/dtkwidget.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-tool-kit:r:6e38a06207e67bc05b7d3345d880e6f4]
+file_filter            = translations/deepin-tool-kit.6e38a06207e67bc05b7d3345d880e6f4/<lang>.ts
+source_file            = translations/deepin-tool-kit.6e38a06207e67bc05b7d3345d880e6f4/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src/translations/dtkdeclarative.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -2451,23 +3021,43 @@ resource_name          = m20--dwidget
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-tool-kit:r:m23--dtkdeclarative]
-file_filter            = translations/deepin-tool-kit.m23--dtkdeclarative/<lang>.ts
-source_file            = translations/deepin-tool-kit.m23--dtkdeclarative/en.ts
+[o:linuxdeepin:p:deepin-voice-note:r:29bc80d32aebb8106223ead54cd02442]
+file_filter            = translations/deepin-voice-note.29bc80d32aebb8106223ead54cd02442/<lang>.ts
+source_file            = translations/deepin-voice-note.29bc80d32aebb8106223ead54cd02442/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m23--dtkdeclarative
+resource_name          = translations/desktop/desktop.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
-[o:linuxdeepin:p:deepin-tool-kit:r:m23--dwidget]
-file_filter            = translations/deepin-tool-kit.m23--dwidget/<lang>.ts
-source_file            = translations/deepin-tool-kit.m23--dwidget/en.ts
+[o:linuxdeepin:p:deepin-voice-note:r:deepin-voice-note]
+file_filter            = translations/deepin-voice-note.deepin-voice-note/<lang>.ts
+source_file            = translations/deepin-voice-note.deepin-voice-note/en.ts
 source_lang            = en
 type                   = QT
 minimum_perc           = 0
-resource_name          = m23--dwidget
+resource_name          = deepin-voice-note.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-voice-note:r:desktop]
+file_filter            = translations/deepin-voice-note.desktop/<lang>.ts
+source_file            = translations/deepin-voice-note.desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:deepin-voice-note:r:ef9d598a960df14bc26f6b7769dcc781]
+file_filter            = translations/deepin-voice-note.ef9d598a960df14bc26f6b7769dcc781/<lang>.ts
+source_file            = translations/deepin-voice-note.ef9d598a960df14bc26f6b7769dcc781/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/deepin-voice-note.ts (master)
 replace_edited_strings = false
 keep_translations      = false
 
@@ -2491,6 +3081,26 @@ resource_name          = m20--desktop
 replace_edited_strings = false
 keep_translations      = false
 
+[o:linuxdeepin:p:linyaps:r:304ad8396f170f4f174265e91d850f4e]
+file_filter            = translations/linyaps.304ad8396f170f4f174265e91d850f4e/<lang>.ts
+source_file            = translations/linyaps.304ad8396f170f4f174265e91d850f4e/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = misc..translations/policy.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:linyaps:r:6e861fdc8edf8f03ac6f0b629a022f2f]
+file_filter            = translations/linyaps.6e861fdc8edf8f03ac6f0b629a022f2f/<lang>.po
+source_file            = translations/linyaps.6e861fdc8edf8f03ac6f0b629a022f2f/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = po/en_US.po (master)
+replace_edited_strings = false
+keep_translations      = false
+
 [o:linuxdeepin:p:scan-assistant:r:desktopts]
 file_filter            = translations/scan-assistant.desktopts/<lang>.ts
 source_file            = translations/scan-assistant.desktopts/en_US.ts
@@ -2508,6 +3118,606 @@ source_lang            = en_US
 type                   = QT
 minimum_perc           = 0
 resource_name          = scan-assistant.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:treeland:r:7309e9da01b4b7fbf5c2ac9c2a2d23a6]
+file_filter            = translations/treeland.7309e9da01b4b7fbf5c2ac9c2a2d23a6/<lang>.ts
+source_file            = translations/treeland.7309e9da01b4b7fbf5c2ac9c2a2d23a6/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/multitaskview.en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:treeland:r:b675317802ed042606e0660179b6b04f]
+file_filter            = translations/treeland.b675317802ed042606e0660179b6b04f/<lang>.ts
+source_file            = translations/treeland.b675317802ed042606e0660179b6b04f/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = src..translations/lockscreen.en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:treeland:r:f56f82288bfe7a231b1be25f7b0cb008]
+file_filter            = translations/treeland.f56f82288bfe7a231b1be25f7b0cb008/<lang>.ts
+source_file            = translations/treeland.f56f82288bfe7a231b1be25f7b0cb008/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = translations/treeland.en_US.ts (master)
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:treeland:r:gerrit-kwin-main]
+file_filter            = translations/treeland.gerrit-kwin-main/<lang>.po
+source_file            = translations/treeland.gerrit-kwin-main/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = kwin.po
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:treeland:r:gerrit-kwin-multitaskview]
+file_filter            = translations/treeland.gerrit-kwin-multitaskview/<lang>.ts
+source_file            = translations/treeland.gerrit-kwin-multitaskview/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = multitasking.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:treeland:r:gerrit-kwin-splitmenu]
+file_filter            = translations/treeland.gerrit-kwin-splitmenu/<lang>.ts
+source_file            = translations/treeland.gerrit-kwin-splitmenu/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = splitmenu.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:1070-dcc-wallpapersetting-plugin]
+file_filter            = translations/other-products.1070-dcc-wallpapersetting-plugin/<lang>.ts
+source_file            = translations/other-products.1070-dcc-wallpapersetting-plugin/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = 1070--dcc-wallpapersetting-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:1070--dde-introductionts]
+file_filter            = translations/other-products.1070--dde-introductionts/<lang>.ts
+source_file            = translations/other-products.1070--dde-introductionts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = 1070--dde-introduction.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:1070--deepin-offline-update-tool]
+file_filter            = translations/other-products.1070--deepin-offline-update-tool/<lang>.ts
+source_file            = translations/other-products.1070--deepin-offline-update-tool/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = 1070--deepin-offline-update-tool
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:1070--deepin-repair]
+file_filter            = translations/other-products.1070--deepin-repair/<lang>.ts
+source_file            = translations/other-products.1070--deepin-repair/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = 1070--deepin-repair
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:1070-uos-license-agent]
+file_filter            = translations/other-products.1070-uos-license-agent/<lang>.ts
+source_file            = translations/other-products.1070-uos-license-agent/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = 1070--uos-license-agent
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:aiassistantdockplugin]
+file_filter            = translations/other-products.aiassistantdockplugin/<lang>.ts
+source_file            = translations/other-products.aiassistantdockplugin/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = AIAssistantDockPlugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:assistant]
+file_filter            = translations/other-products.assistant/<lang>.ts
+source_file            = translations/other-products.assistant/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = assistant
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:assistant-control-plugin]
+file_filter            = translations/other-products.assistant-control-plugin/<lang>.ts
+source_file            = translations/other-products.assistant-control-plugin/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = assistant-control-plugin
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:backup-and-restore-desktop]
+file_filter            = translations/other-products.backup-and-restore-desktop/<lang>.ts
+source_file            = translations/other-products.backup-and-restore-desktop/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = backup-and-restore-desktop
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:bizchat]
+file_filter            = translations/other-products.bizchat/<lang>.ts
+source_file            = translations/other-products.bizchat/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = bizchat
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:bizchatloader]
+file_filter            = translations/other-products.bizchatloader/<lang>.ts
+source_file            = translations/other-products.bizchatloader/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = BizchatLoader
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:deepinaiassistant]
+file_filter            = translations/other-products.deepinaiassistant/<lang>.ts
+source_file            = translations/other-products.deepinaiassistant/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = DeepinAIAssistant
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:deepin-picker]
+file_filter            = translations/other-products.deepin-picker/<lang>.ts
+source_file            = translations/other-products.deepin-picker/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-picker
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:deepin-system-upgrade-tool]
+file_filter            = translations/other-products.deepin-system-upgrade-tool/<lang>.ts
+source_file            = translations/other-products.deepin-system-upgrade-tool/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-system-upgrade-tool
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:deepin-ulink-mobile-assistant-daemonts]
+file_filter            = translations/other-products.deepin-ulink-mobile-assistant-daemonts/<lang>.ts
+source_file            = translations/other-products.deepin-ulink-mobile-assistant-daemonts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-ulink-mobile-assistant-daemon.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:deepin-ulink-mobile-assistant-plugints_ents]
+file_filter            = translations/other-products.deepin-ulink-mobile-assistant-plugints_ents/<lang>.ts
+source_file            = translations/other-products.deepin-ulink-mobile-assistant-plugints_ents/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-ulink-mobile-assistant-plugints_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:deepin-ulink-mobile-assistantts_ents]
+file_filter            = translations/other-products.deepin-ulink-mobile-assistantts_ents/<lang>.ts
+source_file            = translations/other-products.deepin-ulink-mobile-assistantts_ents/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-ulink-mobile-assistantts_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:deepin-ulink-sendtophone-desktopts]
+file_filter            = translations/other-products.deepin-ulink-sendtophone-desktopts/<lang>.ts
+source_file            = translations/other-products.deepin-ulink-sendtophone-desktopts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = deepin-ulink-sendtophone-desktop.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:designer]
+file_filter            = translations/other-products.designer/<lang>.ts
+source_file            = translations/other-products.designer/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = designer
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:errorcode]
+file_filter            = translations/other-products.errorcode/<lang>.ts
+source_file            = translations/other-products.errorcode/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = errorcode
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:fcitxconfigtool]
+file_filter            = translations/other-products.fcitxconfigtool/<lang>.po
+source_file            = translations/other-products.fcitxconfigtool/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = fcitxconfigtool
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:home-uos-activator]
+file_filter            = translations/other-products.home-uos-activator/<lang>.ts
+source_file            = translations/other-products.home-uos-activator/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = home--uos-activator
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:home-uos-activator-cmd]
+file_filter            = translations/other-products.home-uos-activator-cmd/<lang>.ts
+source_file            = translations/other-products.home-uos-activator-cmd/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = home--uos-activator-cmd
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:iso_639-2po]
+file_filter            = translations/other-products.iso_639-2po/<lang>.po
+source_file            = translations/other-products.iso_639-2po/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = iso_639-2.po
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:iso_639-3po]
+file_filter            = translations/other-products.iso_639-3po/<lang>.po
+source_file            = translations/other-products.iso_639-3po/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = iso_639-3.po
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:iso_639-5po]
+file_filter            = translations/other-products.iso_639-5po/<lang>.po
+source_file            = translations/other-products.iso_639-5po/en.po
+source_lang            = en
+type                   = PO
+minimum_perc           = 0
+resource_name          = iso_639-5.po
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:linguist]
+file_filter            = translations/other-products.linguist/<lang>.ts
+source_file            = translations/other-products.linguist/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = linguist
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:policy]
+file_filter            = translations/other-products.policy/<lang>.ts
+source_file            = translations/other-products.policy/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = policy
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:qtbase]
+file_filter            = translations/other-products.qtbase/<lang>.ts
+source_file            = translations/other-products.qtbase/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = qtbase
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:qt_help]
+file_filter            = translations/other-products.qt_help/<lang>.ts
+source_file            = translations/other-products.qt_help/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = qt_help
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:union-id-account]
+file_filter            = translations/other-products.union-id-account/<lang>.json
+source_file            = translations/other-products.union-id-account/en.json
+source_lang            = en
+type                   = KEYVALUEJSON
+minimum_perc           = 0
+resource_name          = Union ID account
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:union-id-client]
+file_filter            = translations/other-products.union-id-client/<lang>.json
+source_file            = translations/other-products.union-id-client/en.json
+source_lang            = en
+type                   = KEYVALUEJSON
+minimum_perc           = 0
+resource_name          = Union ID client
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-activator]
+file_filter            = translations/other-products.uos-activator/<lang>.ts
+source_file            = translations/other-products.uos-activator/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-activator
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-activator-cmd]
+file_filter            = translations/other-products.uos-activator-cmd/<lang>.ts
+source_file            = translations/other-products.uos-activator-cmd/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-activator-cmd
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-activator-cmd_en_usts]
+file_filter            = translations/other-products.uos-activator-cmd_en_usts/<lang>.ts
+source_file            = translations/other-products.uos-activator-cmd_en_usts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-activator-cmd_en_US.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-activator_ents]
+file_filter            = translations/other-products.uos-activator_ents/<lang>.ts
+source_file            = translations/other-products.uos-activator_ents/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-activator_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-activator_en_usts]
+file_filter            = translations/other-products.uos-activator_en_usts/<lang>.ts
+source_file            = translations/other-products.uos-activator_en_usts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-activator_en_US.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-ai]
+file_filter            = translations/other-products.uos-ai/<lang>.ts
+source_file            = translations/other-products.uos-ai/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-ai-assistant_.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-ai-assistant]
+file_filter            = translations/other-products.uos-ai-assistant/<lang>.ts
+source_file            = translations/other-products.uos-ai-assistant/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-ai-assistant_zh_CN.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-ai-settings]
+file_filter            = translations/other-products.uos-ai-settings/<lang>.ts
+source_file            = translations/other-products.uos-ai-settings/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-ai-settings_zh_CN.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-ai-tray]
+file_filter            = translations/other-products.uos-ai-tray/<lang>.ts
+source_file            = translations/other-products.uos-ai-tray/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-ai-tray_zh_CN.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-applicense-activator_ents]
+file_filter            = translations/other-products.uos-applicense-activator_ents/<lang>.ts
+source_file            = translations/other-products.uos-applicense-activator_ents/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-applicense-activator_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-applicense-activator_en_usts]
+file_filter            = translations/other-products.uos-applicense-activator_en_usts/<lang>.ts
+source_file            = translations/other-products.uos-applicense-activator_en_usts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-applicense-activator_en_US.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-applicense-agent_ents]
+file_filter            = translations/other-products.uos-applicense-agent_ents/<lang>.ts
+source_file            = translations/other-products.uos-applicense-agent_ents/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-applicense-agent_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:UOS-ID]
+file_filter            = translations/other-products.UOS-ID/<lang>.json
+source_file            = translations/other-products.UOS-ID/en.json
+source_lang            = en
+type                   = KEYVALUEJSON
+minimum_perc           = 0
+resource_name          = UOS ID
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-license-agent]
+file_filter            = translations/other-products.uos-license-agent/<lang>.ts
+source_file            = translations/other-products.uos-license-agent/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-license-agent
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-license-agent_ents]
+file_filter            = translations/other-products.uos-license-agent_ents/<lang>.ts
+source_file            = translations/other-products.uos-license-agent_ents/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-license-agent_en.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-license-agent_en_usts]
+file_filter            = translations/other-products.uos-license-agent_en_usts/<lang>.ts
+source_file            = translations/other-products.uos-license-agent_en_usts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-license-agent_en_US.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-license-recover_en_usts]
+file_filter            = translations/other-products.uos-license-recover_en_usts/<lang>.ts
+source_file            = translations/other-products.uos-license-recover_en_usts/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-license-recover_en_US.ts
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-recovery-gui]
+file_filter            = translations/other-products.uos-recovery-gui/<lang>.ts
+source_file            = translations/other-products.uos-recovery-gui/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-recovery-gui
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-recovery-tool]
+file_filter            = translations/other-products.uos-recovery-tool/<lang>.ts
+source_file            = translations/other-products.uos-recovery-tool/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-recovery-tool
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-remote-assistance]
+file_filter            = translations/other-products.uos-remote-assistance/<lang>.ts
+source_file            = translations/other-products.uos-remote-assistance/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-remote-assistance
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-service-support]
+file_filter            = translations/other-products.uos-service-support/<lang>.ts
+source_file            = translations/other-products.uos-service-support/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-service-support
+replace_edited_strings = false
+keep_translations      = false
+
+[o:linuxdeepin:p:other-products:r:uos-service-support_ents]
+file_filter            = translations/other-products.uos-service-support_ents/<lang>.ts
+source_file            = translations/other-products.uos-service-support_ents/en.ts
+source_lang            = en
+type                   = QT
+minimum_perc           = 0
+resource_name          = uos-service-support_en.ts
 replace_edited_strings = false
 keep_translations      = false
 
